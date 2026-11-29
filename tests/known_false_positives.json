@@ -111,12 +111,6 @@
       "Watts-WFHTLCDRF"
     ]
   },
-  "NETIDM": {
-    "count": 1,
-    "models": [
-      "IDM"
-    ]
-  },
   "Nexa-Security": {
     "count": 125,
     "models": [
