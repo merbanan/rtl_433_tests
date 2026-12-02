@@ -1,0 +1,36 @@
+# Captured test: body 3152cd20000003e2
+{142}55555555555516ea18a96690000001f10c0c
+# Captured smoke: body 3152cd80000000e2
+{142}55555555555516ea18a966c0000000711094
+# Captured inactive: body 3152cd0000000062
+{142}55555555555516ea18a96680000000310f0c
+# Captured low_battery: body 31882a100e00003e
+{138}2aaaaaaaaaaa8b750c620a840380000f9fc0
+# Captured co: body 3152cd40170210ef
+{142}55555555555516ea18a966a00b810877a7a4
+# Captured smoke: body 3152cd80170000e3
+{142}55555555555516ea18a966c00b8000718684
+# Synthetic rejection: inverted captured button-test row
+{142}aaaaaaaaaaaae915e756996ffffffe0ef3f0
+# Synthetic unknown/combined event c0
+{141}aaaaaaaaaaaa2dd4abcdefc05a814355b1a8
+# Synthetic unknown/combined event a0
+{141}aaaaaaaaaaaa2dd4abcdefa05a814355a0a8
+# Synthetic unknown/combined event ff
+{141}aaaaaaaaaaaa2dd4abcdefff5a814359bba8
+# Synthetic recovery: bad CRC followed by valid Office CO in the same row
+{272}aaaaaaaaaaaa2dd43152cd40170210ef4eaaaaaaaaaaaa2dd43152cd40170210ef4f
+# Synthetic rejection: missing alternating preamble
+{136}ffffffffffff2dd43152cd40170210ef4f
+# Synthetic rejection: last CRC bit missing
+{135}aaaaaaaaaaaa2dd43152cd40170210ef4e
+# Synthetic rejection: one data bit changed
+{136}aaaaaaaaaaaa2dd43352cd40170210ef4f
+# Synthetic rejection: one CRC bit changed
+{136}aaaaaaaaaaaa2dd43152cd40170210ef4e
+# Synthetic rejection: truncated sync
+{55}aaaaaaaaaaaa2c
+# Synthetic rejection: wrong sync
+{136}aaaaaaaaaaaa00003152cd40170210ef4f
+# Synthetic rejection: all zero
+{160}0000000000000000000000000000000000000000

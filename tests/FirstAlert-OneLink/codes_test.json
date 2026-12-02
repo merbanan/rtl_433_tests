@@ -1,0 +1,18 @@
+{"model": "FirstAlert-OneLink", "id": "3152cd", "event": "test", "house_code": "3152cd", "location": 0, "mic": "CRC"}
+{"model": "FirstAlert-OneLink", "id": "3152cd", "event": "smoke", "house_code": "3152cd", "location": 0, "mic": "CRC"}
+{"model": "FirstAlert-OneLink", "id": "3152cd", "event": "inactive", "house_code": "3152cd", "location": 0, "mic": "CRC"}
+{"model": "FirstAlert-OneLink", "id": "31882a", "event": "low_battery", "house_code": "31882a", "location": 14, "mic": "CRC"}
+{"model": "FirstAlert-OneLink", "id": "3152cd", "event": "co", "house_code": "3152cd", "location": 23, "mic": "CRC"}
+{"model": "FirstAlert-OneLink", "id": "3152cd", "event": "smoke", "house_code": "3152cd", "location": 23, "mic": "CRC"}
+{}
+{"model": "FirstAlert-OneLink", "id": "abcdef", "event": "smoke|co", "house_code": "abcdef", "location": 90, "mic": "CRC"}
+{"model": "FirstAlert-OneLink", "id": "abcdef", "event": "smoke|test", "house_code": "abcdef", "location": 90, "mic": "CRC"}
+{"model": "FirstAlert-OneLink", "id": "abcdef", "event": "smoke|co|test|low_battery|unknown", "house_code": "abcdef", "location": 90, "mic": "CRC"}
+{"model": "FirstAlert-OneLink", "id": "3152cd", "event": "co", "house_code": "3152cd", "location": 23, "mic": "CRC"}
+{}
+{}
+{}
+{}
+{}
+{}
+{}
