@@ -29,7 +29,7 @@ Flex decoder (raw bits):
 
 Bytes are sent LSB first. After reflecting each byte:
 
-    ID:16h AVG:8d GUST:8d WIND:8d AVG_DIR:8d GUST_DIR:8d DIR:8d FLAGS:8b ?:8h ?:2b
+    ID:16h AVG:8d GUST:8d WIND:8d AVG_DIR:8d GUST_DIR:8d DIR:8d FLAGS:8b CHK:8h ?:2b
 
 | Field    | Byte | Meaning                                                    |
 |----------|------|------------------------------------------------------------|
@@ -40,8 +40,8 @@ Bytes are sent LSB first. After reflecting each byte:
 | AVG_DIR  | 5    | average direction, degrees, low 8 bits                     |
 | GUST_DIR | 6    | gust direction, degrees, low 8 bits                        |
 | DIR      | 7    | wind direction, degrees, low 8 bits                        |
-| FLAGS    | 8    | bit 1: DIR +256, bit 2: GUST_DIR +256, bit 3: AVG_DIR +256 (bit 0 = MSB of the reflected byte) |
-| ?        | 8-10 | remaining bits unknown (checksum? battery?)                |
+| FLAGS    | 8    | `(b8 & 0x8f) == 0x08` always; 0x40: DIR +256, 0x20: GUST_DIR +256, 0x10: AVG_DIR +256 (after reflect) |
+| CHK      | 9    | low 5 bits = sum of bytes 0-8, masked with 0x1f; upper 3 bits always 0 in the first copy (bit 7 is the repeat counter) |
 
 The last bit of byte 9 (raw bit 79) toggles between the two copies of a message.
 
@@ -50,7 +50,7 @@ display modes, including directions above 255 degrees for each of the three dire
 
 ## Samples
 
-Codes are raw (before reflect). Values decoded with `conf/Vion-C6500.conf`.
+Codes are raw (before reflect). Values decoded with `vion_c6500.c`; the `.json` files are the reference output.
 
 | File                     | Raw code (82 bits)          | Wind km/h | Dir ° | Gust km/h | Gust dir ° | Avg km/h | Avg dir ° |
 |--------------------------|-----------------------------|-----------|-------|-----------|------------|----------|-----------|

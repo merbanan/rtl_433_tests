@@ -8,6 +8,6 @@ All three are transmitted in every message.
 - Modulation: OOK PWM, short 142 us, long 278 us, sync 414 us
 - 82 bits every ~14.4 s, each message sent twice
 
-A flex decoder is available as `conf/Vion-C6500.conf` in rtl_433.
+Decoded by `src/devices/vion_c6500.c` in rtl_433 (model `Vion-C6500`).
 
 - [01](01/) — samples from one unit
