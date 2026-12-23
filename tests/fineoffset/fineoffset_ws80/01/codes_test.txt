@@ -1,0 +1,11 @@
+# Fine Offset WS80 outdoor sensor
+# {N}<hex>
+#
+# Source: https://github.com/merbanan/rtl_433/issues/1965
+
+# Posted by zuckschwerdt, matches g003_868M_1000k.cu8 in this directory
+{219}55555555555516ea4001801c800048c4daab800b85001fffa343800
+
+# Message posted by davidefa, preamble and sync word added.
+# WsView app: 20.1 C, wind 8.64 km/h, gust 10.08 km/h, bearing 109, battery 2.72 V
+{208}aaaaaaaaaaaa2dd4800a003b0000888a5938186d1c00ffffd8df
