@@ -1,0 +1,18 @@
+{"model" : "FirstAlert-OneLink", "id" : "3152cd", "location" : 0, "alarm" : 0, "smoke" : 0, "co" : 0, "test" : 1, "flags" : 32, "mic" : "CRC"}
+{"model" : "FirstAlert-OneLink", "id" : "3152cd", "location" : 0, "alarm" : 1, "smoke" : 1, "co" : 0, "test" : 0, "flags" : 128, "mic" : "CRC"}
+{"model" : "FirstAlert-OneLink", "id" : "3152cd", "location" : 0, "alarm" : 0, "smoke" : 0, "co" : 0, "test" : 0, "flags" : 0, "mic" : "CRC"}
+{"model" : "FirstAlert-OneLink", "id" : "31882a", "location" : 14, "battery_ok" : 0, "alarm" : 0, "smoke" : 0, "co" : 0, "test" : 0, "flags" : 16, "mic" : "CRC"}
+{"model" : "FirstAlert-OneLink", "id" : "3152cd", "location" : 23, "alarm" : 1, "smoke" : 0, "co" : 1, "test" : 0, "flags" : 64, "mic" : "CRC"}
+{"model" : "FirstAlert-OneLink", "id" : "3152cd", "location" : 23, "alarm" : 1, "smoke" : 1, "co" : 0, "test" : 0, "flags" : 128, "mic" : "CRC"}
+{}
+{"model" : "FirstAlert-OneLink", "id" : "abcdef", "location" : 90, "alarm" : 1, "smoke" : 1, "co" : 1, "test" : 0, "flags" : 192, "mic" : "CRC"}
+{"model" : "FirstAlert-OneLink", "id" : "abcdef", "location" : 90, "alarm" : 1, "smoke" : 1, "co" : 0, "test" : 1, "flags" : 160, "mic" : "CRC"}
+{"model" : "FirstAlert-OneLink", "id" : "abcdef", "location" : 90, "battery_ok" : 0, "alarm" : 1, "smoke" : 1, "co" : 1, "test" : 1, "flags" : 255, "mic" : "CRC"}
+{}
+{}
+{}
+{}
+{}
+{}
+{}
+{}
