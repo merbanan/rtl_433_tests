@@ -1,0 +1,40 @@
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 24, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 340.235, "temperature_F" : 41.955, "raw" : "c000f18e261b", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 24, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 350.118, "temperature_F" : 40.955, "raw" : "c000f8901510", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 24, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 344.471, "temperature_F" : 40.099, "raw" : "c000f4913e1d", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 24, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 72.000, "temperature_F" : 39.098, "raw" : "c00033932d0b", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 24, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 90.353, "temperature_F" : 38.240, "raw" : "c00040950bbf", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 24, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 153.882, "temperature_F" : 37.237, "raw" : "c0006d96337d", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 26, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 153.882, "humidity" : 76.412, "raw" : "d0006d3c65f9", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 26, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 72.000, "humidity" : 71.244, "raw" : "d000334d6919", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 26, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 72.000, "humidity" : 66.076, "raw" : "d000335e25b1", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 26, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 327.529, "humidity" : 61.212, "raw" : "d000e86e6008", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 26, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 303.529, "humidity" : 56.044, "raw" : "d000d77f211c", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 26, "wind_avg_mi_h" : 1.000, "wind_dir_deg" : 313.412, "humidity" : 50.876, "raw" : "d001de906a4c", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 22, "wind_avg_mi_h" : 2.000, "wind_dir_deg" : 255.529, "solar_radiation_W_m2" : 1.760, "raw" : "b002b5001ccb", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 22, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 300.706, "solar_radiation_W_m2" : 21.114, "raw" : "b000d5030ef1", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 22, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 357.176, "solar_radiation_W_m2" : 40.469, "raw" : "b000fd053487", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 22, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 271.059, "solar_radiation_W_m2" : 58.065, "raw" : "b000c0081299", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 22, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 350.118, "solar_radiation_W_m2" : 77.419, "raw" : "b000f80b09bc", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 22, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 295.059, "solar_radiation_W_m2" : 96.774, "raw" : "b000d10d3c60", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 25, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 248.471, "wind_max_mi_h" : 0.000, "raw" : "c800b000030c", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 25, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 0.000, "wind_max_mi_h" : 3.000, "raw" : "c80000038a76", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 25, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 293.647, "wind_max_mi_h" : 5.000, "raw" : "c800d0053ec8", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 25, "wind_avg_mi_h" : 1.000, "wind_dir_deg" : 293.647, "wind_max_mi_h" : 8.000, "raw" : "c801d0080d13", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 30, "wind_avg_mi_h" : 1.000, "wind_dir_deg" : 259.765, "rain_count" : 38, "raw" : "f001b8264d65", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 21, "wind_avg_mi_h" : 4.000, "wind_dir_deg" : 296.471, "rain_rate_in_h" : 0.000, "raw" : "a804d2ff7e5a", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 20, "wind_avg_mi_h" : 1.000, "wind_dir_deg" : 344.471, "raw" : "a001f4ff7457", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 28, "wind_avg_mi_h" : 4.000, "wind_dir_deg" : 282.353, "raw" : "e004c8085f32", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 30, "wind_avg_mi_h" : 8.000, "wind_dir_deg" : 275.294, "rain_count" : 38, "raw" : "f008c3264668", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 25, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 0.000, "wind_max_mi_h" : 5.000, "raw" : "c800000548ee", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 25, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 90.353, "wind_max_mi_h" : 2.000, "raw" : "c80040020963", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 25, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 180.706, "wind_max_mi_h" : 5.000, "raw" : "c80080053783", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 30, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 269.647, "rain_count" : 38, "raw" : "f000bf2645ba", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 21, "wind_avg_mi_h" : 1.000, "wind_dir_deg" : 360.000, "rain_rate_in_h" : 0.000, "raw" : "a801ffff733c", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 21, "wind_avg_mi_h" : 1.000, "wind_dir_deg" : 151.059, "rain_rate_in_h" : 22.154, "raw" : "a8016b0d4fb8", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 21, "wind_avg_mi_h" : 3.000, "wind_dir_deg" : 110.118, "rain_rate_in_h" : 0.591, "raw" : "a8034ee75adb", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 21, "wind_avg_mi_h" : 1.000, "wind_dir_deg" : 97.412, "rain_rate_in_h" : 0.514, "raw" : "a8014523612f", "mic" : "CRC"}
+{"model" : "Davis-VantagePro1", "id" : 1, "msg_type" : 21, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 145.412, "rain_rate_in_h" : 0.035, "raw" : "a80067fe7da2", "mic" : "CRC"}
+{}
+{}
+{}
+{}

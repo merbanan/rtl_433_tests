@@ -19,3 +19,4 @@ Sets:
 - `01`: one packet per message type (temperature, humidity, wind gust, rain count,
   rain rate, solar, UV, unknown 0x1C), recorded with an RTL-SDR at 916.45 MHz.
 
+- `02`: 40 selected codes and, for reference, all different packets from a one day log.

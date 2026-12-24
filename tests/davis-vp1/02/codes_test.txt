@@ -1,0 +1,73 @@
+# Selected codes from all_codes.txt, see README.md
+
+# temperature
+{68}fe3feb831ccda4e00
+{68}fe3fef03ecabbee00
+{68}fe3fee82ecc1a8e00
+{68}fe3fe99a6ca5a5e00
+{68}fe3fefeaac97a0400
+{68}fe3fea4b2c99a8200
+
+# humidity
+{68}fa3fea4b86acac000
+{68}fa3fe99a9ab4ace00
+{68}fa3fe99b0aadae400
+{68}fa3fef4312fcbde00
+{68}fa3fe8a202bdb8e00
+{68}fa2fec23ecd4b9a00
+
+# solar radiation
+{68}f937ea93fee3a5800
+{68}f93feaa27ec7ae000
+{68}f93fea02bee9a3c00
+{68}f93fefe3dedbacc00
+{68}f93fef025eb7b8400
+{68}f93feba29ee1bf200
+
+# wind gust
+{68}f63fef93fe9fb9e00
+{68}f63feffa7ed732200
+{68}f63fefa2bec1bd800
+{68}f62fefa3dea7a6e00
+
+# rain count
+{68}f82fef1336a6ab200
+
+# rain rate, no rain
+{68}f53beda200c0b4a00
+
+# UV, no sensor
+{68}fd2fee8200e8a2a00
+
+# unknown type 0x1c
+{68}fc3bef63de82b6600
+
+# highest wind speed
+{68}f83de9e336cebd200
+
+# wind direction
+{68}f63feffabef6b1000
+{68}f63fefeb7eb7a7200
+{68}f63feff2be89a7c00
+{68}f83fe81336aeb4400
+{68}f52fe8020098b8600
+
+# rain rate, fast timer (from the issue)
+{68}f52fe94a9e86bc400
+{68}f527ec6a30d2a4800
+
+# rain rate, slow timer (from the issue)
+{68}f52feaea76bca1600
+{68}f53fe8cb00a0b7400
+
+# rejected, one bit changed in byte 0
+{68}be3feb831ccda4e00
+
+# rejected, one bit changed in byte 1
+{68}fe3eea4b2c99a8200
+
+# rejected, one bit changed in byte 3
+{68}fa3fe8a200bdb8e00
+
+# rejected, one bit changed in byte 5
+{68}f93fefe3dedba4c00
