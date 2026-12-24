@@ -1,0 +1,9 @@
+# Apator Metra E-RM 30 modules with a known label
+#
+# Source: https://github.com/merbanan/rtl_433/issues/3741
+# The frames from the issue, whitened again and with preamble and sync word added (#3862).
+
+# Label 301172165, 94.413 m3
+{208}aaaa699aec4ec2bc2e1bea2fea7ad239f897570aae12a14538b6
+# Label 301172896, 72.448 m3
+{208}aaaa699aec01c0bc2e8d6e299a7ad239b097570aae12a14846b0
