@@ -1,0 +1,2 @@
+{"time" : "@0.888016s", "model" : "Etekcity-ZAP-5LX", "count" : 10, "num_rows" : 10, "len" : 25, "data" : "1115330", "button" : "1-ON", "row" : "1", "action" : "ON"}
+{"time" : "@1.787400s", "model" : "Etekcity-ZAP-5LX", "count" : 10, "num_rows" : 10, "len" : 25, "data" : "11153c0", "button" : "1-OFF", "row" : "1", "action" : "OFF"}
