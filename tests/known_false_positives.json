@@ -18,6 +18,18 @@
       "Typhur-SyncGold"
     ]
   },
+  "Bresser-Gateway": {
+    "count": 1,
+    "models": [
+      "Bresser-WaterTimer"
+    ]
+  },
+  "Bresser-WaterTimer": {
+    "count": 6,
+    "models": [
+      "Bresser-Gateway"
+    ]
+  },
   "Chrysler-CarRemote": {
     "count": 1,
     "models": [
@@ -93,12 +105,6 @@
       "LaCrosse-TX232TH"
     ]
   },
-  "LaCrosse-TX22UIT": {
-    "count": 1,
-    "models": [
-      "EcoWitt-WN20"
-    ]
-  },
   "LaCrosse-TX232TH": {
     "count": 1,
     "models": [
@@ -153,12 +159,6 @@
     "count": 2,
     "models": [
       "Auriol-AHFL"
-    ]
-  },
-  "WEC-2103": {
-    "count": 1,
-    "models": [
-      "Basics-Meat"
     ]
   },
   "Watchman-Plus": {

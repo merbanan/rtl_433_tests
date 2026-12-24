@@ -12,6 +12,3 @@ Captures by JonFear, all from the sensor with id 196665:
 `codes_test.txt` has two codes from the same issue: the code of `g003`, and a
 message from another sensor posted by davidefa together with the values shown in
 the WsView app.
-
-The `protocol` file restricts the test to the WS80 decoder, as LaCrosse-TX22UIT
-gives a false positive on the second code.

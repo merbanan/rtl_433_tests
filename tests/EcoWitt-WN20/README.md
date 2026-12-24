@@ -17,7 +17,3 @@ voltage matches and reports 100% battery level, matching `battery_pct`.
 Protocol is identical to the WH40 family (type code 0x40) in ambientweather_wh31e.c,
 but uses type code 0x20, a 10-byte payload (one extra byte before CRC/SUM vs WH40's
 9), and full-byte battery encoding at 0.02V per unit instead of 5-bit at 0.1V.
-
-`g057_915M_1000k` also contains a pre-existing, unrelated LaCrosse-TX22UIT false
-positive on the same raw signal -- confirmed present even without the WN20 decoder
-registered, so it's not caused by this decoder.
