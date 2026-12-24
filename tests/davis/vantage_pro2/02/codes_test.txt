@@ -1,0 +1,53 @@
+# Messages documented in https://github.com/lheijst/weewx-rtldavis (rtldavis.py),
+# with preamble, sync word and trailer added. Not recorded for this test.
+
+# temperature, digital : 80 00 00 33 8D 00 25 11
+{112}aaaacb89010000ccb100a488ffff
+
+# temperature, analog : 81 00 00 59 45 00 A3 E6
+{112}aaaacb898100009aa200c567ffff
+
+# temperature, no sensor : 81 00 DB FF C3 00 AB F8
+{112}aaaacb898100dbffc300d51fffff
+
+# humidity, digital : A0 00 00 C9 3D 00 2A 87
+{112}aaaacb8905000093bc0054e1ffff
+
+# humidity, analog : A0 00 00 22 85 00 ED E3
+{112}aaaacb8905000044a100b7c7ffff
+
+# humidity, no sensor : A1 00 DB 00 03 00 47 C7
+{112}aaaacb898500db00c000e2e3ffff
+
+# rain : E0 00 00 05 05 00 9F 3D
+{112}aaaacb89070000a0a000f9bcffff
+
+# rain, no sensor : E1 00 DB 80 03 00 16 8D
+{112}aaaacb898700db01c00068b1ffff
+
+# UV : 40 00 00 12 45 00 B5 2A
+{112}aaaacb8902000048a200ad54ffff
+
+# UV, no sensor : 41 00 DE FF C3 00 A9 8D
+{112}aaaacb8982007bffc30095b1ffff
+
+# solar : 61 00 DB 00 43 00 F4 3B
+{112}aaaacb898600db00c2002fdcffff
+
+# solar, no sensor : 60 00 00 FF C5 00 79 DA
+{112}aaaacb89060000ffa3009e5bffff
+
+# rain rate, none : 50 00 00 FF 75 00 48 5B
+{112}aaaacb890a0000ffae0012daffff
+
+# rain rate, light : 50 00 00 FE 75 00 7F 6B
+{112}aaaacb890a00007fae00fed6ffff
+
+# rain rate, heavy : 50 00 00 1B 15 00 3F 80
+{112}aaaacb890a0000d8a800fc01ffff
+
+# gust, no sensor : 90 00 00 00 05 00 31 51
+{112}aaaacb8909000000a0008c8affff
+
+# gust : 91 00 DB 00 03 0E 89 85
+{112}aaaacb898900db00c07091a1ffff

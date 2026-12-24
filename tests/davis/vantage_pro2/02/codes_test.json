@@ -1,0 +1,17 @@
+{"model" : "Davis-VantagePro2", "id" : 1, "msg_type" : 8, "battery_ok" : 1, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 0, "temperature_F" : 82.400, "raw" : "800000338d00", "mic" : "CRC"}
+{"model" : "Davis-VantagePro2", "id" : 2, "msg_type" : 8, "battery_ok" : 1, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 0, "temperature_F" : 74.389, "raw" : "810000594500", "mic" : "CRC"}
+{"model" : "Davis-VantagePro2", "id" : 2, "msg_type" : 8, "battery_ok" : 1, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 309, "raw" : "8100dbffc300", "mic" : "CRC"}
+{"model" : "Davis-VantagePro2", "id" : 1, "msg_type" : 10, "battery_ok" : 1, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 0, "humidity" : 96.900, "raw" : "a00000c93d00", "mic" : "CRC"}
+{"model" : "Davis-VantagePro2", "id" : 1, "msg_type" : 10, "battery_ok" : 1, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 0, "humidity" : 83.548, "raw" : "a00000228500", "mic" : "CRC"}
+{"model" : "Davis-VantagePro2", "id" : 2, "msg_type" : 10, "battery_ok" : 1, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 309, "raw" : "a100db000300", "mic" : "CRC"}
+{"model" : "Davis-VantagePro2", "id" : 1, "msg_type" : 14, "battery_ok" : 1, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 0, "rain_count" : 5, "raw" : "e00000050500", "mic" : "CRC"}
+{"model" : "Davis-VantagePro2", "id" : 2, "msg_type" : 14, "battery_ok" : 1, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 309, "raw" : "e100db800300", "mic" : "CRC"}
+{"model" : "Davis-VantagePro2", "id" : 1, "msg_type" : 4, "battery_ok" : 1, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 0, "uvi" : 1.460, "raw" : "400000124500", "mic" : "CRC"}
+{"model" : "Davis-VantagePro2", "id" : 2, "msg_type" : 4, "battery_ok" : 1, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 313, "raw" : "4100deffc300", "mic" : "CRC"}
+{"model" : "Davis-VantagePro2", "id" : 2, "msg_type" : 6, "battery_ok" : 1, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 309, "solar_radiation_W_m2" : 1.758, "raw" : "6100db004300", "mic" : "CRC"}
+{"model" : "Davis-VantagePro2", "id" : 1, "msg_type" : 6, "battery_ok" : 1, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 0, "raw" : "600000ffc500", "mic" : "CRC"}
+{"model" : "Davis-VantagePro2", "id" : 1, "msg_type" : 5, "battery_ok" : 1, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 0, "raw" : "500000ff7500", "mic" : "CRC"}
+{"model" : "Davis-VantagePro2", "id" : 1, "msg_type" : 5, "battery_ok" : 1, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 0, "raw" : "500000fe7500", "mic" : "CRC"}
+{"model" : "Davis-VantagePro2", "id" : 1, "msg_type" : 5, "battery_ok" : 1, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 0, "raw" : "5000001b1500", "mic" : "CRC"}
+{"model" : "Davis-VantagePro2", "id" : 1, "msg_type" : 9, "battery_ok" : 1, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 0, "wind_max_mi_h" : 0.000, "raw" : "900000000500", "mic" : "CRC"}
+{"model" : "Davis-VantagePro2", "id" : 2, "msg_type" : 9, "battery_ok" : 1, "wind_avg_mi_h" : 0.000, "wind_dir_deg" : 309, "wind_max_mi_h" : 0.000, "raw" : "9100db00030e", "mic" : "CRC"}
