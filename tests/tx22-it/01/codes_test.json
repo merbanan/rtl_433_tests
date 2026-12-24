@@ -1,0 +1,8 @@
+{"time" : "2026-12-24 12:37:18", "model" : "LaCrosse-TX22UIT", "id" : 161, "flags" : 37, "temperature_C" : 4.400, "humidity" : 91, "rain_mm" : 0.000, "wind_avg_km_h" : 2.880, "wind_gust_km_h" : 9.720, "wind_dir_deg" : 180, "mic" : "CRC"}
+{"time" : "2026-12-24 12:37:18", "model" : "LaCrosse-TX22UIT", "id" : 161, "flags" : 37, "temperature_C" : 4.400, "humidity" : 91, "rain_mm" : 0.000, "wind_avg_km_h" : 3.960, "wind_gust_km_h" : 0.000, "wind_dir_deg" : 202, "mic" : "CRC"}
+{"time" : "2026-12-24 12:37:18", "model" : "LaCrosse-TX22UIT", "id" : 161, "flags" : 37, "temperature_C" : 4.400, "humidity" : 91, "rain_mm" : 0.000, "wind_avg_km_h" : 0.360, "wind_gust_km_h" : 3.960, "wind_dir_deg" : 180, "mic" : "CRC"}
+{"time" : "2026-12-24 12:37:18", "model" : "LaCrosse-TX22UIT", "id" : 163, "flags" : 131, "rain_mm" : 2.590, "wind_avg_km_h" : 4.320, "wind_gust_km_h" : 10.440, "wind_dir_deg" : 180, "mic" : "CRC"}
+{"time" : "2026-12-24 12:37:18", "model" : "LaCrosse-TX22UIT", "id" : 163, "flags" : 131, "temperature_C" : 4.200, "rain_mm" : 2.590, "wind_avg_km_h" : 6.840, "wind_dir_deg" : 157, "mic" : "CRC"}
+{"time" : "2026-12-24 12:37:18", "model" : "LaCrosse-TX22UIT", "id" : 163, "flags" : 131, "rain_mm" : 2.590, "wind_avg_km_h" : 6.480, "wind_gust_km_h" : 3.960, "wind_dir_deg" : 112, "mic" : "CRC"}
+{"time" : "2026-12-24 12:37:18", "model" : "LaCrosse-TX22UIT", "id" : 163, "flags" : 131, "humidity" : 91, "rain_mm" : 2.590, "wind_avg_km_h" : 6.480, "wind_dir_deg" : 157, "mic" : "CRC"}
+{"time" : "2026-12-24 12:37:18", "model" : "LaCrosse-TX22UIT", "id" : 163, "flags" : 130, "rain_mm" : 2.590, "wind_avg_km_h" : 3.240, "wind_dir_deg" : 0, "mic" : "CRC"}
