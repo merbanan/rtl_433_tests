@@ -1,14 +1,15 @@
-{"time" : "@0.023172s", "model" : "Gear-Hive", "type" : "TPMS", "id" : "2b4ea1", "counter" : 1888, "pressure_kPa" : 112.500, "temperature_C" : 33.000, "mic" : "CHECKSUM"}
-{"time" : "@0.102540s", "model" : "Gear-Hive", "type" : "TPMS", "id" : "2b4ea1", "counter" : 1888, "pressure_kPa" : 112.500, "temperature_C" : 33.000, "mic" : "CHECKSUM"}
-{"time" : "@0.102540s", "model" : "Gear-Hive", "type" : "TPMS", "id" : "29b6a2", "counter" : 327, "pressure_kPa" : 143.750, "temperature_C" : 29.000, "mic" : "CHECKSUM"}
-{"time" : "@0.102540s", "model" : "Gear-Hive", "type" : "TPMS", "id" : "29b6a2", "counter" : 327, "pressure_kPa" : 143.750, "temperature_C" : 29.000, "mic" : "CHECKSUM"}
-{"time" : "@0.102540s", "model" : "Gear-Hive", "type" : "TPMS", "id" : "29b6a2", "counter" : 327, "pressure_kPa" : 143.750, "temperature_C" : 29.000, "mic" : "CHECKSUM"}
-{"time" : "@0.102540s", "model" : "Gear-Hive", "type" : "TPMS", "id" : "29b6a2", "counter" : 327, "pressure_kPa" : 143.750, "temperature_C" : 29.000, "mic" : "CHECKSUM"}
-{"time" : "@0.102540s", "model" : "Gear-Hive", "type" : "TPMS", "id" : "29b6a2", "counter" : 327, "pressure_kPa" : 143.750, "temperature_C" : 29.000, "mic" : "CHECKSUM"}
-{"time" : "@0.102540s", "model" : "Gear-Hive", "type" : "TPMS", "id" : "29b6a2", "counter" : 327, "pressure_kPa" : 143.750, "temperature_C" : 29.000, "mic" : "CHECKSUM"}
-{"time" : "@2.387772s", "model" : "Gear-Hive", "type" : "TPMS", "id" : "2b4ea1", "counter" : 3949, "pressure_kPa" : 218.750, "temperature_C" : 33.000, "mic" : "CHECKSUM"}
-{"time" : "@2.469460s", "model" : "Gear-Hive", "type" : "TPMS", "id" : "2b4ea1", "counter" : 3949, "pressure_kPa" : 218.750, "temperature_C" : 33.000, "mic" : "CHECKSUM"}
-{"time" : "@2.652480s", "model" : "Gear-Hive", "type" : "TPMS", "id" : "2b4ea1", "counter" : 3949, "pressure_kPa" : 218.750, "temperature_C" : 33.000, "mic" : "CHECKSUM"}
-{"time" : "@2.811184s", "model" : "Gear-Hive", "type" : "TPMS", "id" : "2b4ea1", "counter" : 3949, "pressure_kPa" : 218.750, "temperature_C" : 33.000, "mic" : "CHECKSUM"}
-{"time" : "@2.908952s", "model" : "Gear-Hive", "type" : "TPMS", "id" : "2b4ea1", "counter" : 3949, "pressure_kPa" : 218.750, "temperature_C" : 33.000, "mic" : "CHECKSUM"}
-{"time" : "@2.988628s", "model" : "Gear-Hive", "type" : "TPMS", "id" : "2b4ea1", "counter" : 3949, "pressure_kPa" : 218.750, "temperature_C" : 33.000, "mic" : "CHECKSUM"}
+{"time" : "@0.023172s", "model" : "Gear-Hive", "type" : "TPMS", "id" : "fcad3a84", "pressure_kPa" : 115.410, "temperature_C" : 33.000, "flags" : 214}
+{"time" : "@0.102540s", "model" : "Gear-Hive", "type" : "TPMS", "id" : "fcad3a84", "pressure_kPa" : 115.410, "temperature_C" : 33.000, "flags" : 214}
+{"time" : "@0.102540s", "model" : "Gear-Hive", "type" : "TPMS", "id" : "40a6da89", "pressure_kPa" : 145.002, "temperature_C" : 29.000, "flags" : 214}
+{"time" : "@0.102540s", "model" : "Gear-Hive", "type" : "TPMS", "id" : "40a6da89", "pressure_kPa" : 145.002, "temperature_C" : 29.000, "flags" : 214}
+{"time" : "@0.102540s", "model" : "Gear-Hive", "type" : "TPMS", "id" : "40a6da89", "pressure_kPa" : 145.002, "temperature_C" : 29.000, "flags" : 214}
+{"time" : "@0.102540s", "model" : "Gear-Hive", "type" : "TPMS", "id" : "40a6da89", "pressure_kPa" : 145.002, "temperature_C" : 29.000, "flags" : 214}
+{"time" : "@0.102540s", "model" : "Gear-Hive", "type" : "TPMS", "id" : "40a6da89", "pressure_kPa" : 145.002, "temperature_C" : 29.000, "flags" : 214}
+{"time" : "@0.102540s", "model" : "Gear-Hive", "type" : "TPMS", "id" : "40a6da89", "pressure_kPa" : 145.002, "temperature_C" : 29.000, "flags" : 214}
+{"time" : "@1.834484s", "model" : "Gear-Hive", "type" : "TPMS", "id" : "44ba8efe", "pressure_kPa" : 201.228, "temperature_C" : 30.000, "flags" : 211}
+{"time" : "@2.387772s", "model" : "Gear-Hive", "type" : "TPMS", "id" : "fcad3a84", "pressure_kPa" : 214.544, "temperature_C" : 33.000, "flags" : 214}
+{"time" : "@2.469460s", "model" : "Gear-Hive", "type" : "TPMS", "id" : "fcad3a84", "pressure_kPa" : 214.544, "temperature_C" : 33.000, "flags" : 214}
+{"time" : "@2.652480s", "model" : "Gear-Hive", "type" : "TPMS", "id" : "fcad3a84", "pressure_kPa" : 214.544, "temperature_C" : 33.000, "flags" : 214}
+{"time" : "@2.811184s", "model" : "Gear-Hive", "type" : "TPMS", "id" : "fcad3a84", "pressure_kPa" : 214.544, "temperature_C" : 33.000, "flags" : 214}
+{"time" : "@2.908952s", "model" : "Gear-Hive", "type" : "TPMS", "id" : "fcad3a84", "pressure_kPa" : 214.544, "temperature_C" : 33.000, "flags" : 214}
+{"time" : "@2.988628s", "model" : "Gear-Hive", "type" : "TPMS", "id" : "fcad3a84", "pressure_kPa" : 214.544, "temperature_C" : 33.000, "flags" : 214}
