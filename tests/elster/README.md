@@ -82,3 +82,16 @@ unknown.
 Only one clean 0x7f capture has been posted so far; a second came in
 too weak for rtl_433's demod to lock onto (per the reporter, their own
 re-centering analyzer could still decode it) and wasn't attached.
+
+## Update: cleartext meter readings (issue #3650, PR #3651)
+
+@rpwjanzen posted ~31000 decoded type-2 messages from a network without
+encryption, about 1000 of them with a meter reading. The type-2 codes at the
+end of `codes_test.txt` are made from a selection of these: sync word, the
+posted message whitened with 0xaa, and the CRC. The three readings with import
+and export were confirmed on the display of the meter.
+
+The type-2 decoder now searches for the last 64 bits of the sync word instead
+of trying the CRC at every position. The older type-2 codes were cut to 32
+bits of the sync word, so the missing `f0f00ff0` was added in front of them.
+There is still no `.cu8` with a meter reading.
