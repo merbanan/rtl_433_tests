@@ -350,7 +350,8 @@ def main():
 
     # print some summary
     print("%d records tested, %d have failed" % (nb_ok+nb_fail, nb_fail))
-    return nb_fail
+    # Not the count, an exit code wraps at 256. No records means a wrong path.
+    return 1 if nb_fail or not nb_ok else 0
 
 
 if __name__ == '__main__':
