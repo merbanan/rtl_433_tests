@@ -1,0 +1,26 @@
+# Fine Offset WN35 leaf wetness sensor
+# {N}<hex>
+#
+# Made from the messages posted by @hansniekus in
+# https://github.com/merbanan/rtl_433/pull/3679, with preamble and sync added
+
+# 305E 7% 1.70V
+{128}aaaaaa2dd43500305e010655075570eb
+
+# 305E 0% 1.68V
+{144}aaaaaa2dd43500305e01061c00540943a028
+
+# 305E 0% 1.68V
+{144}aaaaaa2dd43500305e01061d00544f8a2010
+
+# 4139 0% 1.72V
+{144}aaaaaa2dd435004139010588005661f42014
+
+# 4139 14% 1.72V
+{144}aaaaaa2dd43500413901074c0e56056c2010
+
+# 4139 35% 1.72V
+{144}aaaaaa2dd4350041390109682356dc762020
+
+# 4139 39% 1.72V
+{144}aaaaaa2dd4350041390109d62756a0ac2012
