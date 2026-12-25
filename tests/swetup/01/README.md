@@ -1,0 +1,3 @@
+# SWETUP
+
+See `../README.md`.
