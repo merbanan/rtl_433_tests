@@ -21,3 +21,10 @@ module, so it differs from the reading on the meter by a fixed offset.
 Two messages from modules with a known label, by alex-waage, from
 https://github.com/merbanan/rtl_433/issues/3741
 The second one has a reverse volume of 1 l.
+
+## 03
+
+172 messages from 26 modules with reverse volumes up to 141 l, by carpalex, from
+https://github.com/merbanan/rtl_433/pull/3869
+The volumes of a module never decrease. In messages sent shortly after midnight the
+date can still be the day before.
