@@ -21,3 +21,8 @@ module, so it differs from the reading on the meter by a fixed offset.
 Two messages from modules with a known label, by alex-waage, from
 https://github.com/merbanan/rtl_433/issues/3741
 The second one has a reverse volume of 1 l.
+
+## 03
+
+Messages from modules with known values for reverse flow volume
+Also see https://github.com/merbanan/rtl_433/pull/3869 for decoding
