@@ -59,3 +59,10 @@ Once known, supply it at registration time to decrypt `flags`:
 Verified against all 15 open/closed-labeled frames in `codes_test.txt`
 (both sensors, the seeds above) — every one matches its label, including
 the one the original annotator marked uncertain (`Open?`).
+
+## Update: the decoder finds the seed (PR #3692)
+
+The decoder now finds the seed itself from 6 messages with different counters,
+see `../seed_discovery/`. `state`, `contact_open`, `reed` and `alarm` were
+replaced by `loop1` (the contact of the V-DW21R), `loop2` and `loop3`, and
+`battery_low` by `battery_ok`.
