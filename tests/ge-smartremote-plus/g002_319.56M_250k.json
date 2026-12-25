@@ -1,0 +1,4 @@
+{"time" : "@0.285820s", "model" : "GE-Smartremote-RF108", "count" : 1, "num_rows" : 1, "rows" : [{"len" : 25, "data" : "5550540", "channel" : 1, "action" : "off", "id" : 349205}], "codes" : ["{25}5550540"]}
+{"time" : "@0.329152s", "model" : "GE-Smartremote-RF108", "count" : 1, "num_rows" : 1, "rows" : [{"len" : 25, "data" : "5550540", "channel" : 1, "action" : "off", "id" : 349205}], "codes" : ["{25}5550540"]}
+{"time" : "@0.372380s", "model" : "GE-Smartremote-RF108", "count" : 1, "num_rows" : 1, "rows" : [{"len" : 25, "data" : "5550540", "channel" : 1, "action" : "off", "id" : 349205}], "codes" : ["{25}5550540"]}
+{"time" : "@0.415640s", "model" : "GE-Smartremote-RF108", "count" : 1, "num_rows" : 1, "rows" : [{"len" : 25, "data" : "5550540", "channel" : 1, "action" : "off", "id" : 349205}], "codes" : ["{25}5550540"]}
