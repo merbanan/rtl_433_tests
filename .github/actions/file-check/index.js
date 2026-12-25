@@ -58,10 +58,14 @@ exec(`git diff-tree --no-commit-id --name-only -r ${refspec} --diff-filter d`, (
     if (!file.startsWith('tests/')) {
       // not checked
     }
-    else if (basename == 'ignore' || basename == 'protocol' || basename == 'samplerate') {
+    else if (basename == 'ignore' || basename == 'protocol' || basename == 'samplerate' || basename == 'demod' || basename == 'repeat') {
       // ok
     }
     else if (basename === 'README.md') {
+      // ok
+    }
+    else if (file == 'tests/known_false_positives.json') {
+      // read by bin/run_test.py
       // ok
     }
     else if (dirname == 'tests') {
@@ -106,6 +110,10 @@ exec(`git diff-tree --no-commit-id --name-only -r ${refspec} --diff-filter d`, (
     }
     else if (ext == '.cs16') {
       errors += check_cs16(file)
+    }
+    else if (ext == '.ook') {
+      // pulse data, has no sample rate
+      // ok
     }
     else if (ext == '.jpg') {
       errors += check_image(file)
