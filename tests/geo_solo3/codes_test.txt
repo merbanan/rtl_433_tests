@@ -1,0 +1,2 @@
+# Example message of merbanan/rtl_433#3804
+{320}aaaaaa7bb9a1007b1d484050035900da05f6297a023f586c0494bb4e00ddea3f6af99ecc1fbd7d12
