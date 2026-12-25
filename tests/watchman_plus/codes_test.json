@@ -1,18 +1,18 @@
-{"model" : "Watchman-Plus", "id" : "05073745", "level" : "0", "battery_ok" : 1}
-{"model" : "Watchman-Plus", "id" : "05073745", "level" : "1", "battery_ok" : 1}
-{"model" : "Watchman-Plus", "id" : "05073745", "level" : "2", "battery_ok" : 1}
-{"model" : "Watchman-Plus", "id" : "05073745", "level" : "3", "battery_ok" : 1}
-{"model" : "Watchman-Plus", "id" : "05073745", "level" : "4", "battery_ok" : 1}
-{"model" : "Watchman-Plus", "id" : "05073745", "level" : "5", "battery_ok" : 1}
-{"model" : "Watchman-Plus", "id" : "05073745", "level" : "6", "battery_ok" : 1}
-{"model" : "Watchman-Plus", "id" : "05073745", "level" : "7", "battery_ok" : 1}
-{"model" : "Watchman-Plus", "id" : "05073745", "level" : "8", "battery_ok" : 1}
-{"model" : "Watchman-Plus", "id" : "05073745", "level" : "9", "battery_ok" : 1}
-{"model" : "Watchman-Plus", "id" : "05073745", "level" : "F", "battery_ok" : 1}
-{"model" : "Watchman-Plus", "id" : "05073745", "level" : "3", "battery_ok" : 0}
-{"model" : "Watchman-Plus", "id" : "05404105", "level" : "3", "battery_ok" : 1}
-{"model" : "Watchman-Plus", "id" : "05404105", "level" : "2", "battery_ok" : 1}
-{"model" : "Watchman-Plus", "id" : "05404105", "level" : "1", "battery_ok" : 1}
-{"model" : "Watchman-Plus", "id" : "05404105", "level" : "0", "battery_ok" : 1}
-{"model" : "Watchman-Plus", "id" : "05404105", "level" : "3", "battery_ok" : 1}
-{"model" : "Watchman-Plus", "id" : "07353167", "level" : "3", "battery_ok" : 1}
+{"model" : "Watchman-Plus", "id" : "05404105", "level" : "3", "level_fault" : 0, "bund_alarm" : 0, "bund_fault" : 0, "battery_ok" : 1, "mic" : "CHECKSUM"}
+{"model" : "Watchman-Plus", "id" : "05073745", "level" : "0", "level_fault" : 0, "bund_alarm" : 0, "bund_fault" : 0, "battery_ok" : 1, "mic" : "CHECKSUM"}
+{"model" : "Watchman-Plus", "id" : "05404105", "level" : "2", "level_fault" : 0, "bund_alarm" : 0, "bund_fault" : 0, "battery_ok" : 1, "mic" : "CHECKSUM"}
+{"model" : "Watchman-Plus", "id" : "05404105", "level" : "1", "level_fault" : 0, "bund_alarm" : 0, "bund_fault" : 0, "battery_ok" : 1, "mic" : "CHECKSUM"}
+{"model" : "Watchman-Plus", "id" : "05404105", "level" : "0", "level_fault" : 0, "bund_alarm" : 0, "bund_fault" : 0, "battery_ok" : 1, "mic" : "CHECKSUM"}
+{"model" : "Watchman-Plus", "id" : "05073745", "level" : "2", "level_fault" : 0, "bund_alarm" : 0, "bund_fault" : 0, "battery_ok" : 1, "mic" : "CHECKSUM"}
+{"model" : "Watchman-Plus", "id" : "05073745", "level" : "3", "level_fault" : 0, "bund_alarm" : 0, "bund_fault" : 0, "battery_ok" : 1, "mic" : "CHECKSUM"}
+{"model" : "Watchman-Plus", "id" : "05073745", "level" : "9", "level_fault" : 0, "bund_alarm" : 0, "bund_fault" : 0, "battery_ok" : 1, "mic" : "CHECKSUM"}
+{"model" : "Watchman-Plus", "id" : "05073745", "level" : "3", "level_fault" : 0, "bund_alarm" : 0, "bund_fault" : 0, "battery_ok" : 1, "mic" : "CHECKSUM"}
+{"model" : "Watchman-Plus", "id" : "05757061", "level" : "7", "level_fault" : 0, "bund_alarm" : 0, "bund_fault" : 0, "battery_ok" : 1, "mic" : "CHECKSUM"}
+{"model" : "Watchman-Plus", "id" : "05757061", "level" : "6", "level_fault" : 0, "bund_alarm" : 0, "bund_fault" : 0, "battery_ok" : 1, "mic" : "CHECKSUM"}
+{"model" : "Watchman-Plus", "id" : "10237432", "level" : "0", "level_fault" : 0, "bund_alarm" : 0, "bund_fault" : 0, "battery_ok" : 1, "mic" : "CHECKSUM"}
+{"model" : "Watchman-Plus", "id" : "10237432", "level" : "2", "level_fault" : 0, "bund_alarm" : 0, "bund_fault" : 0, "battery_ok" : 1, "mic" : "CHECKSUM"}
+{"model" : "Watchman-Plus", "id" : "10237432", "level" : "3", "level_fault" : 0, "bund_alarm" : 0, "bund_fault" : 0, "battery_ok" : 1, "mic" : "CHECKSUM"}
+{"model" : "Watchman-Plus", "id" : "10237432", "level" : "9", "level_fault" : 0, "bund_alarm" : 0, "bund_fault" : 0, "battery_ok" : 1, "mic" : "CHECKSUM"}
+{"model" : "Watchman-Plus", "id" : "05757061", "level" : "6", "level_fault" : 0, "bund_alarm" : 1, "bund_fault" : 0, "battery_ok" : 1, "mic" : "CHECKSUM"}
+{"model" : "Watchman-Plus", "id" : "05757061", "level" : "6", "level_fault" : 0, "bund_alarm" : 0, "bund_fault" : 1, "battery_ok" : 1, "mic" : "CHECKSUM"}
+{"model" : "Watchman-Plus", "id" : "05757061", "level_fault" : 1, "bund_alarm" : 0, "bund_fault" : 0, "battery_ok" : 1, "mic" : "CHECKSUM"}

@@ -1,52 +1,40 @@
 # Kingspan/Watchman Plus (Niveau) oil tank monitor
-# {N}<hex>
-#
-# Source: https://github.com/merbanan/rtl_433/issues/2133 and the earlier
-# https://groups.google.com/g/rtl_433/c/VJSPl7h0848 thread. Decoder and protocol
-# reverse engineered from that data; see readme.md.
-#
-# Each code is the demodulated logical bitstream (already collapsed from the
-# underlying OOK PWM), used directly as a -y test vector -- this bypasses pulse
-# detection, since the real short_width/long_width have not been confirmed
-# end-to-end against the raw .cu8 captures in 01/ (see readme.md). All 18 real
-# messages available across the GitHub issue and Google Groups thread are
-# included below, covering 3 independent physical devices and all 10 display
-# digits (0-9), the "F" (full) state, and a battery-low reading. All match the
-# decoder's output exactly (see codes_test.json).
-
-# Scoff123 (id 05073745), display level 0
-{64}fff53ddd14401043
-# Scoff123 (id 05073745), display level 1
-{64}fff53ddd14501783
-# Scoff123 (id 05073745), display level 2
-{64}fff53ddd14481383
-# Scoff123 (id 05073745), display level 3
-{64}fff53ddd14581583
-# Scoff123 (id 05073745), display level 4
-{64}fff53ddd14441183
-# Scoff123 (id 05073745), display level 5
-{64}fff53ddd14541683
-# Scoff123 (id 05073745), display level 6
-{64}fff53ddd144c1283
-# Scoff123 (id 05073745), display level 7
-{64}fff53ddd145c1483
-# Scoff123 (id 05073745), display level 8
-{64}fff53ddd14421083
-# Scoff123 (id 05073745), display level 9
-{64}fff53ddd14521703
-# Scoff123 (id 05073745), display F, bund alarm off
-{64}fff53ddd144a1303
-# Scoff123 (id 05073745), display level 3, battery low
-{64}fff53ddd14583581
-# arfond (id 05404105), display level 3
-{64}fff51421345812c3
-# arfond (id 05404105), display level 2
-{64}fff51421344816c3
-# arfond (id 05404105), display level 1
-{64}fff51421345011c3
-# arfond (id 05404105), display level 0
-{64}fff51421344015c3
-# arfond (id 05404105), display level 3, after reseating batteries
-{64}fff5142134581266
-# Carl S (id 07353167), display level 3
-{72}fff774d75c5912853d
+# {N}<hex>, one bit per pulse
+# From https://github.com/merbanan/rtl_433/issues/2133 and #3604
+# arfond, converted from PCM: 45 08 16 03 9a
+{278}fffffffffffffff0f87c003e1f0000f80007c03ff0f8007c3ff000000f807c3ff00ff8
+# Scoff123: e5 77 14 00 90
+{280}fffffffffffffff0f87c03ffffc3fff87fff0f8007c3e001f000000000f800007c03ff
+# arfond, converted from PCM: 45 08 16 02 9b
+{278}fffffffffffffff0f87c003e1f0000f80007c03ff0f8007c03e000001f0ffc3ff00ff8
+# arfond, converted from PCM: 45 08 16 01 9c
+{277}fffffffffffffff0f87c003e1f0000f80007c03ff0f8007c3e0000001f000fffe01ff0
+# arfond, converted from PCM: 45 08 16 00 9d
+{277}fffffffffffffff0f87c003e1f0000f80007c03ff0f8007c000000003e1f0fffe01ff0
+# Scoff123: e5 77 14 02 8e
+{283}fffffffffffffff0f87c03ffffc3fff87fff0f8007c3e001f00f8000007c03fff8007fe
+# Scoff123: e5 77 14 03 8d
+{284}fffffffffffffff0f87c03ffffc3fff87fff0f8007c3e001f0ffc000003e1f0ffc003ff
+# Scoff123: e5 77 14 09 87
+{284}fffffffffffffff0f87c03ffffc3fff87fff0f8007c3e001f0f807c0003e1fffc0003ff
+# Scoff123: e5 77 14 0d 03 80
+{325}fffffffffffffff0f87c03ffffc3fff87fff0f8007c3e001f0f87fe0001f0ffc000003e00000001ff8
+# gconey: 31 de 17 13 07 c0
+{327}fffffffffffffff0f8007fe01f00fffff0fffe1fffc3e001f0ffc03e001f0fffe00001f0000000fffe
+# gconey: 31 de 17 13 06 c1
+{327}fffffffffffffff0f8007fe01f00fffff0fffe1fffc3e001f0ffc03e001f00ffc00003e1f00000fffe
+# s0x00c: 1a 3f 21 13 00 73
+{325}fffffffffffffff00f87fe001f0fffffffc03e1f0000f807c3ff00f8007c000000003e1ff807fff0f8
+# s0x00c: 1a 3f 21 13 02 71
+{325}fffffffffffffff00f87fe001f0fffffffc03e1f0000f807c3ff00f8007c03e000001f0f8007fff0f8
+# s0x00c: 1a 3f 21 13 03 70
+{325}fffffffffffffff00f87fe001f0fffffffc03e1f0000f807c3ff00f8007c3ff000000f800007fff0f8
+# s0x00c: 1a 3f 21 13 09 6a
+{326}fffffffffffffff00f87fe001f0fffffffc03e1f0000f807c3ff00f8007c3e01f0000f807c3e1ff87c
+# gconey, made from the posted bytes
+# liquid in the bund: 31 de 17 13 16 b1
+{329}fffffffffffffff0f8007fe01f00fffff0fffe1fffc3e001f0ffc03e001f00ffc3e001f0f8007fe1ff8
+# bund sensor disconnected: 31 de 17 13 26 a1
+{328}fffffffffffffff0f8007fe01f00fffff0fffe1fffc3e001f0ffc03e001f00ffc03e01f0f80007c3ff
+# level sensor disconnected: 31 de 17 0f cb
+{287}fffffffffffffff0f8007fe01f00fffff0fffe1fffc3e001f0fffff0000f87fe1f00fffe
