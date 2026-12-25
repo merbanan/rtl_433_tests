@@ -1,0 +1,5 @@
+# Frames of a newer meter posted in https://github.com/merbanan/rtl_433/issues/2317
+# The posted meter ID is masked, a made up ID and the matching CRC are used here.
+{288}aaaaaaaad391d391190101000024c17b84ba6a85110200000000a60b008073df0100d5ef
+{240}aaaaaaaad391d39113020100002411324849e54e5343da4874579259d7f6
+{288}aaaaaaaad391d391190102000024c17a88ba6a7a2c0000000000a20b00809f1f00009df2

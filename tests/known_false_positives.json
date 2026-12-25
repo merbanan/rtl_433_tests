@@ -99,9 +99,8 @@
     ]
   },
   "LaCrosse-R3": {
-    "count": 16,
+    "count": 12,
     "models": [
-      "LaCrosse-BreezePro",
       "LaCrosse-TX232TH"
     ]
   },
