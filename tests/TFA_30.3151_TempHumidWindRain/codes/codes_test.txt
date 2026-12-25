@@ -1,0 +1,4 @@
+# 7 repeats, message from https://github.com/merbanan/rtl_433/pull/3830
+{865}faaaaaa2dd45cc0ee370000030cdf0015555545ba8b981dc6e00000619be002aaaaa8b7517303b8dc00000c337c0055555516ea2e60771b800001866f800aaaaaa2dd45cc0ee370000030cdf0015555545ba8b981dc6e00000619be002aaaaa8b7517303b8dc00000c337c000
+# damaged message with a matching CRC, from https://github.com/merbanan/rtl_433/issues/3687, no output expected
+{144}aaaaaa2dd4510e1e541efe39f16bffffffff
