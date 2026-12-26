@@ -1,0 +1,134 @@
+# DREJTIM_A 2026-11-08 22:49:53
+{138}0faffcc0f58f2ac8ffffff5ffeffffbd428{138}0faefcc0f58f2ac8ffffff5ffeffff3ec18
+# DREJTIM_B 2026-11-08 22:57:42
+{138}0faffcc0f58f2ac8ffffffeffeffff6d928{138}0faefcc0f58f2ac8ffffffeffeffffee118
+# DREJTIM_B 2026-11-08 23:01:03
+{138}0faffcc0f58f2ac9ffffffeffeffffee118{138}0faefcc0f58f2ac9ffffffeffeffff6d928
+# DREJTIM_C 2026-11-08 23:03:17
+{138}0faffcc0f58f2bc8ffffffeffeffffee118{138}0faefcc0f58f2bc8ffffffeffeffff6d928
+# DREJTIM_D 2026-11-08 23:07:45
+{138}0faffcc0f58f2ac8ffffff6ffeffffed128{139}0faefcc0f58f2ac8ffffff6ffeffff6e918
+# DREJTIM_V1 2026-11-20 09:07:19
+{138}0faffcc0f58f0cc3ffffff4c74ffff619e8{138}0faefcc0f58f0cc3ffffff4c74ffffe21d8
+# DREJTIM_V1 2026-11-20 09:08:26
+{138}0faffcc0f58f0bc3ffffff4c74ffffe8178{138}0faefcc0f58f0bc3ffffff4c74ffff6b948
+# DREJTIM_V1 2026-11-20 09:10:40
+{138}0faffcc0f58f0cc4ffffff3c74ffff78878{138}0faefcc0f58f0cc4ffffff3c74fffffb048
+# DREJTIM_V1 2026-11-20 09:11:47
+{138}0faffcc0f58f0cc5ffffff3c74fffffb048{138}0faefcc0f58f0cc5ffffff3c74ffff78878
+# DREJTIM_V1 2026-11-20 09:14:01
+{138}0faffcc0f58f0cc5fffffffc74ffffbb448{138}0faefcc0f58f0cc5fffffffc74ffff38c78
+# DREJTIM_V1 2026-11-20 09:15:08
+{138}0faffcc0f58f0dc5fffffffc74ffff38c78{138}0faefcc0f58f0dc5fffffffc74ffffbb448
+# DREJTIM_V1 2026-11-20 09:17:22
+{138}0faffcc0f58f0ec5ffffff7c74ffff3dc28{138}0faefcc0f58f0ec5ffffff7c74ffffbe418
+# DREJTIM_V1 2026-11-20 09:19:36
+{138}0faffcc0f58f0fc5ffffff7c74ffffbe418{138}0faefcc0f58f0fc5ffffff7c74ffff3dc28
+# DREJTIM_V1 2026-11-20 09:21:50
+{138}0faffcc0f58f0fc5ffffff3c74ffff7e818{138}0faefcc0f58f0fc5ffffff3c74fffffd028
+# DREJTIM_V1 2026-11-20 09:22:57
+{138}0faffcc0f58f10c5ffffff3c74ffffdf208{138}0faefcc0f58f10c5ffffff3c74ffff5ca38
+# DREJTIM_V1 2026-11-20 09:24:04
+{138}0faffcc0f58f10c5ffffffbc74ffff5fa08{138}0faefcc0f58f10c5ffffffbc74ffffdc238
+# ERA_V0 2026-11-09 09:47:11
+{138}0faffcc0f58f25c7ffffffeffbffffe21d8{138}0faefcc0f58f25c7ffffffeffbffff619e8
+# ERA_V0 2026-11-09 09:48:18
+{138}0faffcc0f58f26c7ffffffeffbffff67988{138}0faefcc0f58f26c7ffffffeffbffffe41b8
+# ERA_V0 2026-11-09 09:50:32
+{138}0faffcc0f58f27c7ffffffeffbffffe41b8{138}0faefcc0f58f27c7ffffffeffbffff67988
+# ERA_V0 2026-11-09 09:51:39
+{138}0faffcc0f58f27c6ffffffeffbffff67988{138}0faefcc0f58f27c6ffffffeffbffffe41b8
+# ERA_V1 2026-11-09 09:53:53
+{138}0faffcc0f58f28c6ff6fe7effbffff6e918{138}0faefcc0f58f28c6ff6fe7effbffffed128
+# ERA_V1 2026-11-09 09:55:00
+{138}0faffcc0f58f28c6fe7fe6effbffff5ea18{138}0faefcc0f58f28c6fe7fe6effbffffdd228
+# ERA_V1 2026-11-09 09:56:07
+{138}0faffcc0f58f28c6fe6fe6effbffff6e918{138}0faefcc0f58f28c6fe6fe6effbffffed128
+# ERA_V1 2026-11-09 09:57:14
+{138}0faffcc0f58f29c6fe6fe6effbffffed128{138}0faefcc0f58f29c6fe6fe6effbffff6e918
+# ERA_V2 2026-11-09 09:59:28
+{138}0faffcc0f58f29c6fdefd9effbffff29d68{138}0faefcc0f58f29c6fdefd9effbffffaa558
+# ERA_V2 2026-11-09 10:00:35
+{138}0faffcc0f58f29c6fdafdaeffbffff6c938{138}0faefcc0f58f29c6fdafdaeffbffffef108
+# ERA_V2 2026-11-09 10:01:42
+{138}0faffcc0f58f2ac5fdafd9effbffffe9168{138}0faefcc0f58f2ac5fdafd9effbffff6a958
+# ERA_V3 2026-11-20 08:36:03
+{138}0faffcc0f58f0ec2ffffff4c74ffffe41b8{138}0faefcc0f58f0ec2ffffff4c74ffff67988
+# ERA_V3 2026-11-20 08:39:24
+{138}0faffcc0f58f0dc2ffffff4c74ffff619e8{138}0faefcc0f58f0dc2ffffff4c74ffffe21d8
+# ERA_V3 2026-11-20 08:42:45
+{138}0faffcc0f58f0dc2ffaff24c74ffff06f98{138}0faefcc0f58f0dc2ffaff24c74ffff857a8
+# ERA_V3 2026-11-20 08:43:52
+{138}0faffcc0f58f0dc3ff3ff24c74ffff35ca8{138}0faefcc0f58f0dc3ff3ff24c74ffffb6498
+# ERA_V3 2026-11-20 08:44:59
+{138}0faffcc0f58f0dc3ff0feb4c74ffffce318{138}0faefcc0f58f0dc3ff0feb4c74ffff4db28
+# ERA_V3 2026-11-20 08:46:06
+{138}0faffcc0f58f0dc3fe9fe94c74fffffb048{138}0faefcc0f58f0dc3fe9fe94c74ffff78878
+# ERA_V3 2026-11-20 08:47:13
+{138}0faffcc0f58f0dc3febfe94c74ffff9b648{138}0faefcc0f58f0dc3febfe94c74ffff18e78
+# ERA_V3 2026-11-20 08:48:20
+{138}0faffcc0f58f0dc3fe6fe34c74fffff50a8{138}0faefcc0f58f0dc3fe6fe34c74ffff76898
+# ERA_V3 2026-11-20 08:49:27
+{138}0faffcc0f58f0dc2fd7fd34c74ffff936c8{138}0faefcc0f58f0dc2fd7fd34c74ffff10ef8
+# ERA_V3 2026-11-20 08:50:34
+{138}0faffcc0f58f0dc2fdcfdb4c74ffff5ba48{138}0faefcc0f58f0dc2fdcfdb4c74ffffd8278
+# ERA_V3 2026-11-20 08:51:41
+{138}0faffcc0f58f0dc2ff4fda4c74ffff5ea18{138}0faefcc0f58f0dc2ff4fda4c74ffffdd228
+# RAIN_R0 2026-11-09 15:17:42
+{138}0faffcc0f58f2bb7ffffffcff2ffff9b648{138}0faefcc0f58f2bb7ffffffcff2ffff18e78
+# RAIN_R0 2026-11-09 15:18:49
+{138}0faffcc0f58f2cb6ffffffcff2ffff916e8{138}0faefcc0f58f2cb6ffffffcff2ffff12ed8
+# RAIN_R0 2026-11-09 15:19:56
+{138}0faffcc0f58f2db5ffffffcff2ffff97688{138}0faefcc0f58f2db5ffffffcff2ffff14eb8
+# RAIN_R0 2026-11-09 15:21:03
+{138}0faffcc0f58f2eb5ffffffcff2ffff12ed8{138}0faefcc0f58f2eb5ffffffcff2ffff916e8
+# RAIN_R1 2026-11-09 15:24:24
+{139}07d67e607ac798d9ffffffe7f7ffffcdb24{138}0fabfcc0f58f31b3ffffffcfefffff12ed8
+# RAIN_R1 2026-11-09 15:25:31
+{138}0faffcc0f58f32b3ffffffcfefffff9b648{138}0faefcc0f58f32b3ffffffcfefffff18e78
+# RAIN_R1 2026-11-09 15:26:38
+{138}0faffcc0f58f34b2ffffffcfefffff12ed8{138}0faefcc0f58f34b2ffffffcfefffff916e8
+# RAIN_R1 2026-11-09 15:27:45
+{138}0faffcc0f58f36b1ffffffcfefffff916e8{138}0faefcc0f58f36b1ffffffcfefffff12ed8
+# RAIN_R2 2026-11-09 15:32:13
+{138}0faffcc0f58f3dabffeff8cfdfffffcb348{138}0faefcc0f58f3dabffeff8cfdfffff48b78
+# RAIN_R2 2026-11-09 15:33:20
+{138}0faffcc0f58f3eabffffffcfcaffff48b78{138}0faefcc0f58f3eabffffffcfcaffffcb348
+# RAIN_R2 2026-11-09 15:34:27
+{138}0faffcc0f58f3fabffffffcfcaffffcb348{138}0faefcc0f58f3fabffffffcfcaffff48b78
+# RAIN_R3 2026-11-09 15:45:37
+{138}0faffcc0f58f42a7ffffffcfcaffffd8278{138}0faefcc0f58f42a7ffffffcfcaffff5ba48
+# RAIN_R3 2026-11-09 15:46:44
+{138}0faffcc0f58f41a6ffffffcfc6ffffca358{138}0faefcc0f58f41a6ffffffcfc6ffff49b68
+# RAIN_R3 2026-11-09 15:47:51
+{138}0faffcc0f58f3fa5ffffffcfc6ffffcd328{138}0faefcc0f58f3fa5ffffffcfc6ffff4eb18
+# RAIN_R5 2026-11-11 14:43:57
+{139}07d67e607ac792daffffffc7d1ffffdca34{138}0fabfcc0f58f25b5ffffff8fa3ffff30cf8
+# RAIN_R5 2026-11-11 14:45:04
+{138}0faffcc0f58f24b5ffffff8fa3ffffbf408{138}0faefcc0f58f24b5ffffff8fa3ffff3cc38
+# RAIN_R6 2026-11-11 15:05:10
+{138}0faffcc0f58f23b5ffffff8f9fffff728d8{138}0faefcc0f58f23b5ffffff8f9ffffff10e8
+# RAIN_R6 2026-11-11 15:06:17
+{138}0faffcc0f58f23b3ffffff8f83ffff5ca38{138}0faefcc0f58f23b3ffffff8f83ffffdf208
+# RAIN_R6 2026-11-11 15:11:52
+{138}0faffcc0f58f24b3ffffff8f83ffffd52a8{138}0faefcc0f58f24b3ffffff8f83ffff56a98
+# RAIN_R7 2026-11-11 15:29:44
+{138}0faffcc0f58f30adffffff8e26ffff27d88{138}0faefcc0f58f30adffffff8e26ffffa45b8
+# RAIN_R7 2026-11-11 15:30:51
+{138}0faffcc0f58f30acffffff8dc9ffff906f8{138}0faefcc0f58f30acffffff8dc9ffff13ec8
+# RAIN_R7 2026-11-11 15:31:58
+{138}0faffcc0f58f30abffffff8d77ffffdb248{138}0faefcc0f58f30abffffff8d77ffff58a78
+# RAIN_R7 2026-11-11 15:34:12
+{138}0faffcc0f58f30aaffffff8cbcffff06f98{138}0faefcc0f58f30aaffffff8cbcffff857a8
+# RAIN_R7 2026-11-11 15:35:19
+{138}0faffcc0f58f31aaffffff8c89ffff5aa58{138}0faefcc0f58f31aaffffff8c89ffffd9268
+# RAIN_R7 2026-11-11 15:36:26
+{138}0faffcc0f58f31a9ffffff8c89ffffdf208{138}0faefcc0f58f31a9ffffff8c89ffff5ca38
+# RAIN_R7 2026-11-11 15:37:33
+{138}0faffcc0f58f32aaffffff8c89ffffdf208{138}0faefcc0f58f32aaffffff8c89ffff5ca38
+# UV_U0 2026-11-09 10:35:12
+{138}0faffcc0f58f2ac5ffffffaffbffffb54a8{138}0faefcc0f58f2ac5ffffffaffbffff36c98
+# UV_U2 2026-11-09 11:05:21
+{138}0faffcc0f58f31c2ffffff4ff8ffff34cb8{138}0faefcc0f58f31c2ffffff4ff8ffffb7488
+# UV_U2 2026-11-09 11:07:35
+{138}0faffcc0f58f30c3ffffff4ff8ffff34cb8{138}0faefcc0f58f30c3ffffff4ff8ffffb7488
