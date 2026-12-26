@@ -1,0 +1,17 @@
+# One message for each button, from the recordings in https://github.com/merbanan/rtl_433/pull/3895
+{32}b62d40bf  # ALL-OFF
+{32}b62d48b7  # FAN-3
+{32}b62d906f  # FAN-2
+{32}b62d10ef  # FAN-1
+{32}b62dc837  # FAN-4
+{32}b62d8877  # FAN-5
+{32}b62d609f  # FAN-6
+{32}b62d08f7  # FAN-OFF
+{32}b62d28d7  # 1-HR
+{32}b62da857  # 4-HR
+{32}b62dff00  # 8-HR
+{32}b62dc03f  # LIGHT
+{32}b62d7c83  # COLOR
+{32}b62d4db2  # BRIGHTNESS
+{32}b62d9867  # FAN-MODE
+{32}b62d748b  # FAN-DIR
