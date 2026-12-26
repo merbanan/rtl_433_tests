@@ -1,0 +1,8 @@
+{"model": "Elero", "id": "1F23C8", "channel": "01", "counter": 76, "mic": "CRC", "destinations": ["7C0BBB"]}
+{"model": "Elero", "id": "1F23C8", "channel": "01", "counter": 77, "mic": "CRC", "destinations": ["7C0BBB"]}
+{"model": "Elero", "id": "1F23C8", "channel": "01", "counter": 78, "mic": "CRC", "destinations": ["7C0BBB"]}
+{"model": "Elero", "id": "1F23C8", "channel": "01", "counter": 98, "mic": "CRC", "destinations": ["7C0BBB"]}
+{"model": "Elero", "id": "1F23C8", "channel": "01", "counter": 100, "mic": "CRC", "destinations": ["7C0BBB"]}
+{"model": "Elero", "id": "1F23C8", "channel": "01", "counter": 115, "mic": "CRC", "destinations": ["7C0BBB"]}
+{"model": "Elero", "id": "7C0BBB", "counter": 83, "mic": "CRC", "destinations": ["1F23C8"]}
+{"model": "Elero", "id": "1BE5BA", "counter": 236, "mic": "CRC", "destinations": ["1F23C8"]}

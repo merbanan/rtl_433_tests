@@ -36,4 +36,4 @@
 {"model" : "Elero", "id" : "84D351", "channel" : "112203", "command" : "Down", "counter" : 201, "mic" : "CRC"}
 {"model" : "Elero", "id" : "84D351", "channel" : "112203", "command" : "Down", "counter" : 202, "mic" : "CRC"}
 {"model" : "Elero", "id" : "84D351", "channel" : "112203", "command" : "Down", "counter" : 203, "mic" : "CRC"}
-{"model" : "Elero", "id" : "123456", "channel" : "1112131415161718191A1B", "command" : "?", "counter" : 7, "mic" : "CRC"}
+{"model" : "Elero", "id" : "123456", "channel" : "1112131415161718191A1B", "command" : "?", "command_code" : 108, "counter" : 7, "mic" : "CRC"}
