@@ -6,7 +6,7 @@
 # comment, prefixed with the aaaae712 preamble+syncword. Each is CRC16
 # (poly=0x8005, init=0xffff) verified.
 #
-# TH data message (every 50s): id 015a9102, battery 6830 mV, signal -83 dB,
+# TH data message (every 50s): id 015a9102, battery 3415 mV, signal -83 dB,
 # temperature 11.8 C, humidity 88 %
 {256}aaaae71219015a91027dad570d0000000000000000350000000076000158693c
 
