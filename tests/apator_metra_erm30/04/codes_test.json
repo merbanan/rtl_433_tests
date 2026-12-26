@@ -1,0 +1,44 @@
+{"time" : "2024-08-28 01:18:00", "model" : "ApatorMetra-ERM30", "id" : 302475713, "len" : 19, "volume_m3" : 14.528, "reverse_volume_m3" : 0.000, "prev_period_vol_m3" : 11.648, "prev_period_rev_m3" : 0.000, "date" : "2024-08-28", "mic" : "CRC"}
+
+{"time" : "2024-09-28 01:16:58", "model" : "ApatorMetra-ERM30", "id" : 302475713, "len" : 19, "volume_m3" : 16.384, "reverse_volume_m3" : 0.000, "prev_period_vol_m3" : 11.648, "prev_period_rev_m3" : 0.000, "date" : "2024-09-27", "mic" : "CRC"}
+{"time" : "2024-09-28 01:21:00", "model" : "ApatorMetra-ERM30", "id" : 302475713, "len" : 19, "volume_m3" : 16.384, "reverse_volume_m3" : 0.000, "prev_period_vol_m3" : 1.792, "prev_period_rev_m3" : 0.000, "date" : "2024-09-28", "mic" : "CRC"}
+
+{"time" : "2024-10-28 00:22:25", "model" : "ApatorMetra-ERM30", "id" : 302475713, "len" : 19, "volume_m3" : 22.648, "reverse_volume_m3" : 0.000, "prev_period_vol_m3" : 1.792, "prev_period_rev_m3" : 0.000, "date" : "2024-10-27", "mic" : "CRC"}
+{"time" : "2024-10-28 00:26:25", "model" : "ApatorMetra-ERM30", "id" : 302475713, "len" : 19, "volume_m3" : 22.648, "reverse_volume_m3" : 0.000, "prev_period_vol_m3" : 6.144, "prev_period_rev_m3" : 0.000, "date" : "2024-10-28", "mic" : "CRC"}
+
+{"time" : "2024-11-28 00:21:09", "model" : "ApatorMetra-ERM30", "id" : 302475713, "len" : 19, "volume_m3" : 32.486, "reverse_volume_m3" : 0.000, "prev_period_vol_m3" : 6.144, "prev_period_rev_m3" : 0.000, "date" : "2024-11-27", "mic" : "CRC"}
+{"time" : "2024-11-28 00:25:13", "model" : "ApatorMetra-ERM30", "id" : 302475713, "len" : 19, "volume_m3" : 32.486, "reverse_volume_m3" : 0.000, "prev_period_vol_m3" : 9.728, "prev_period_rev_m3" : 0.000, "date" : "2024-11-28", "mic" : "CRC"}
+
+{"time" : "2024-12-28 00:23:29", "model" : "ApatorMetra-ERM30", "id" : 302475713, "len" : 19, "volume_m3" : 42.405, "reverse_volume_m3" : 0.000, "prev_period_vol_m3" : 9.728, "prev_period_rev_m3" : 0.000, "date" : "2024-12-27", "mic" : "CRC"}
+{"time" : "2024-12-28 00:27:33", "model" : "ApatorMetra-ERM30", "id" : 302475713, "len" : 19, "volume_m3" : 42.405, "reverse_volume_m3" : 0.000, "prev_period_vol_m3" : 9.856, "prev_period_rev_m3" : 0.000, "date" : "2024-12-28", "mic" : "CRC"}
+
+{"time" : "2025-01-28 00:26:27", "model" : "ApatorMetra-ERM30", "id" : 302475713, "len" : 19, "volume_m3" : 52.627, "reverse_volume_m3" : 0.000, "prev_period_vol_m3" : 9.856, "prev_period_rev_m3" : 0.000, "date" : "2025-01-27", "mic" : "CRC"}
+{"time" : "2025-01-28 00:30:33", "model" : "ApatorMetra-ERM30", "id" : 302475713, "len" : 19, "volume_m3" : 52.627, "reverse_volume_m3" : 0.000, "prev_period_vol_m3" : 10.112, "prev_period_rev_m3" : 0.000, "date" : "2025-01-28", "mic" : "CRC"}
+
+{"time" : "2025-02-28 00:28:22", "model" : "ApatorMetra-ERM30", "id" : 302475713, "len" : 19, "volume_m3" : 63.627, "reverse_volume_m3" : 0.000, "prev_period_vol_m3" : 10.112, "prev_period_rev_m3" : 0.000, "date" : "2025-02-27", "mic" : "CRC"}
+{"time" : "2025-02-28 00:32:24", "model" : "ApatorMetra-ERM30", "id" : 302475713, "len" : 19, "volume_m3" : 63.627, "reverse_volume_m3" : 0.000, "prev_period_vol_m3" : 10.880, "prev_period_rev_m3" : 0.000, "date" : "2025-02-28", "mic" : "CRC"}
+
+{"time" : "2025-03-28 00:33:47", "model" : "ApatorMetra-ERM30", "id" : 302475713, "len" : 19, "volume_m3" : 70.446, "reverse_volume_m3" : 0.000, "prev_period_vol_m3" : 10.880, "prev_period_rev_m3" : 0.000, "date" : "2025-03-27", "mic" : "CRC"}
+{"time" : "2025-03-28 00:37:51", "model" : "ApatorMetra-ERM30", "id" : 302475713, "len" : 19, "volume_m3" : 70.446, "reverse_volume_m3" : 0.000, "prev_period_vol_m3" : 6.784, "prev_period_rev_m3" : 0.000, "date" : "2025-03-28", "mic" : "CRC"}
+
+{"time" : "2025-04-28 01:33:35", "model" : "ApatorMetra-ERM30", "id" : 302475713, "len" : 19, "volume_m3" : 71.558, "reverse_volume_m3" : 0.000, "prev_period_vol_m3" : 6.784, "prev_period_rev_m3" : 0.000, "date" : "2025-04-27", "mic" : "CRC"}
+{"time" : "2025-04-28 01:37:39", "model" : "ApatorMetra-ERM30", "id" : 302475713, "len" : 19, "volume_m3" : 71.558, "reverse_volume_m3" : 0.000, "prev_period_vol_m3" : 1.024, "prev_period_rev_m3" : 0.000, "date" : "2025-04-28", "mic" : "CRC"}
+
+{"time" : "2025-05-28 01:34:58", "model" : "ApatorMetra-ERM30", "id" : 302475713, "len" : 19, "volume_m3" : 72.459, "reverse_volume_m3" : 0.000, "prev_period_vol_m3" : 1.024, "prev_period_rev_m3" : 0.000, "date" : "2025-05-27", "mic" : "CRC"}
+{"time" : "2025-05-28 01:39:02", "model" : "ApatorMetra-ERM30", "id" : 302475713, "len" : 19, "volume_m3" : 72.459, "reverse_volume_m3" : 0.000, "prev_period_vol_m3" : 0.896, "prev_period_rev_m3" : 0.000, "date" : "2025-05-28", "mic" : "CRC"}
+
+{"time" : "2025-07-28 01:47:27", "model" : "ApatorMetra-ERM30", "id" : 302475713, "len" : 19, "volume_m3" : 74.789, "reverse_volume_m3" : 0.000, "prev_period_vol_m3" : 0.896, "prev_period_rev_m3" : 0.000, "date" : "2025-07-28", "mic" : "CRC"}
+
+{"time" : "2025-08-28 01:42:14", "model" : "ApatorMetra-ERM30", "id" : 302475713, "len" : 19, "volume_m3" : 78.780, "reverse_volume_m3" : 0.000, "prev_period_vol_m3" : 0.896, "prev_period_rev_m3" : 0.000, "date" : "2025-08-27", "mic" : "CRC"}
+{"time" : "2025-08-28 01:46:16", "model" : "ApatorMetra-ERM30", "id" : 302475713, "len" : 19, "volume_m3" : 78.780, "reverse_volume_m3" : 0.000, "prev_period_vol_m3" : 3.968, "prev_period_rev_m3" : 0.000, "date" : "2025-08-28", "mic" : "CRC"}
+
+{"time" : "2025-09-28 01:45:08", "model" : "ApatorMetra-ERM30", "id" : 302475713, "len" : 19, "volume_m3" : 86.730, "reverse_volume_m3" : 0.000, "prev_period_vol_m3" : 3.968, "prev_period_rev_m3" : 0.000, "date" : "2025-09-27", "mic" : "CRC"}
+{"time" : "2025-09-28 01:49:12", "model" : "ApatorMetra-ERM30", "id" : 302475713, "len" : 19, "volume_m3" : 86.730, "reverse_volume_m3" : 0.000, "prev_period_vol_m3" : 7.936, "prev_period_rev_m3" : 0.000, "date" : "2025-09-28", "mic" : "CRC"}
+
+{"time" : "2025-10-28 00:50:34", "model" : "ApatorMetra-ERM30", "id" : 302475713, "len" : 19, "volume_m3" : 94.018, "reverse_volume_m3" : 0.000, "prev_period_vol_m3" : 7.936, "prev_period_rev_m3" : 0.000, "date" : "2025-10-27", "mic" : "CRC"}
+{"time" : "2025-10-28 00:54:34", "model" : "ApatorMetra-ERM30", "id" : 302475713, "len" : 19, "volume_m3" : 94.018, "reverse_volume_m3" : 0.000, "prev_period_vol_m3" : 7.168, "prev_period_rev_m3" : 0.000, "date" : "2025-10-28", "mic" : "CRC"}
+
+{"time" : "2026-05-28 02:11:07", "model" : "ApatorMetra-ERM30", "id" : 302475713, "len" : 19, "volume_m3" : 172.741, "reverse_volume_m3" : 0.000, "prev_period_vol_m3" : 10.368, "prev_period_rev_m3" : 0.000, "date" : "2026-05-28", "mic" : "CRC"}
+
+{"time" : "2026-06-28 02:05:48", "model" : "ApatorMetra-ERM30", "id" : 302475713, "len" : 19, "volume_m3" : 185.959, "reverse_volume_m3" : 0.001, "prev_period_vol_m3" : 10.368, "prev_period_rev_m3" : 0.000, "date" : "2026-06-27", "mic" : "CRC"}
+{"time" : "2026-06-28 02:09:50", "model" : "ApatorMetra-ERM30", "id" : 302475713, "len" : 19, "volume_m3" : 185.959, "reverse_volume_m3" : 0.001, "prev_period_vol_m3" : 13.184, "prev_period_rev_m3" : 0.000, "date" : "2026-06-28", "mic" : "CRC"}
