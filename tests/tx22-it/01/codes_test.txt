@@ -1,0 +1,21 @@
+# LaCrosse TX22 messages with wind, from the log by Goetz Romahn:
+# http://www.g-romahn.de/ws1600/Datepakete_raw.txt
+# Preamble and sync word added. The comments are the values from the log,
+# temperature, wind and gust in 0.1 units (C, km/h), rounded down.
+
+# Temp 044 Humi 91 Rain 000 Wind 028 Dir 180 Gust 097
+{152}aaaa2dd4a1250444109120003808401b890000
+# Temp 044 Humi 91 Rain 000 Wind 039 Dir 202 Gust 000
+{152}aaaa2dd4a125044410912000390b4000710000
+# Temp 044 Humi 91 Rain 000 Wind 003 Dir 180 Gust 039
+{152}aaaa2dd4a1250444109120003801400bde0000
+# Rain 025 Wind 043 Dir 180 Gust 104
+{120}aaaa2dd4a3832005380c401d590000
+# Temp 042 Rain 025 Wind 068 Dir 157
+{120}aaaa2dd4a3830442200537132f0000
+# Rain 025 Wind 064 Dir 112 Gust 039
+{120}aaaa2dd4a38320053512400b660000
+# Humi 91 Rain 025 Wind 064 Dir 157
+{120}aaaa2dd4a383109120053712bc0000
+# Rain 025 Wind 032 Dir 000
+{104}aaaa2dd4a382200530092f0000
