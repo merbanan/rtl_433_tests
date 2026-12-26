@@ -16,7 +16,7 @@ La Crosse Technology TX63U-IT solar-powered wind sensor.
 ## Captures
 
 The captures were made from one physical TX63U-IT while the vane and cups were controlled or observed.
-All five files below contain a frame that has been independently decoded and verified with CRC-16/X-25.
+All files below contain a frame that has been independently decoded and verified with CRC-16/X-25.
 
 | File | Current wind | Current direction | Gust | Gust direction | Frame body including CRC |
 | --- | ---: | --- | ---: | --- | --- |
@@ -25,8 +25,15 @@ All five files below contain a frame that has been independently decoded and ver
 | `west_calm_924M_1000k.cu8` | 0.0 m/s | W (270 deg) | 0.0 m/s | W | `3C C0 C0 00 C0 00 38 F5 10` |
 | `south_12.9ms_gust12.9ms_924M_1000k.cu8` | 12.9 m/s | S (180 deg) | 12.9 m/s | S | `3C C0 80 81 80 81 38 60 73` |
 | `north_outdoor_lowwind_924M_250k.cu8` | 0.2 m/s | N (0 deg) | 0.6 m/s | N | `3C C0 00 02 00 06 38 BE 3C` |
+| `outdoor_east_2.7ms_924M_250k.cu8` | 2.7 m/s | E (90 deg) | 3.7 m/s | E | `3C C0 40 1B 40 25 3D DE 9F` |
+| `outdoor_east_southeast_5.0ms_924M_250k.cu8` | 5.0 m/s | ESE (112.5 deg) | 6.1 m/s | ESE | `3C C0 50 32 50 3D 3F 78 A0` |
+| `outdoor_north_0.2ms_924M_250k.cu8` | 0.2 m/s | N (0 deg) | 1.2 m/s | N | `3C C0 00 02 00 0C 3C EA 87` |
+| `outdoor_north_northwest_3.6ms_924M_250k.cu8` | 3.6 m/s | NNW (337.5 deg) | 5.5 m/s | NNW | `3C C0 F0 24 F0 37 3E A9 21` |
+| `outdoor_northwest_0.2ms_924M_250k.cu8` | 0.2 m/s | NW (315 deg) | 1.2 m/s | NNE | `3C C0 E0 02 10 0C 3C 99 29` |
 
-The 250 ksample/s capture is a short excerpt from a normal outdoor installation and is intentionally included to test decoding at a common low RTL-SDR sample rate. The other captures are 1 Msample/s controlled captures.
+The first 250 ksample/s capture is a short excerpt from a normal outdoor installation and is intentionally included to test decoding at a common low RTL-SDR sample rate. The first four captures are 1 Msample/s controlled captures.
+
+The `outdoor_*` captures are from https://github.com/merbanan/rtl_433/issues/3882, they were missed by the first version of the PSK demodulator.
 
 ## Reverse-engineered RF protocol
 
