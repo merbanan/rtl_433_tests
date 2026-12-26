@@ -1,0 +1,2 @@
+{"time" : "@0.049900s", "model" : "Atlantic-HP270CH", "id" : 51376, "remote_id" : 24670, "type" : "Request", "mode" : "Auto", "setpoint_raw" : 12, "mic" : "CHECKSUM"}
+{"time" : "@0.138976s", "model" : "Atlantic-HP270CH", "id" : 51376, "remote_id" : 24670, "type" : "Reply", "temperature_C" : 44.100, "inlet_temperature_C" : 14.600, "lower_temperature_C" : 16.800, "upper_temperature_C" : 14.800, "outlet_temperature_C" : 19.000, "equipment" : 0, "compressor" : 0, "electric" : 0, "fan" : 0, "external" : 0, "mic" : "CHECKSUM"}
