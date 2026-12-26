@@ -28,3 +28,9 @@ The second one has a reverse volume of 1 l.
 https://github.com/merbanan/rtl_433/pull/3869
 The volumes of a module never decrease. In messages sent shortly after midnight the
 date can still be the day before.
+
+## 04
+
+29 messages from module with id 302475713, by carpalex, from
+https://github.com/merbanan/rtl_433/pull/3881, capturing the latching of
+`prev_period_vol_m3` field, when the billing period resets

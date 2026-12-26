@@ -1,1 +1,1 @@
-{"time" : "@0.042853s", "model" : "ApatorMetra-ERM30", "id" : 302472913, "len" : 19, "volume_m3" : 0.000, "reverse_volume_m3" : 0.000, "date" : "2024-07-28", "mic" : "CRC"}
+{"time" : "@0.042853s", "model" : "ApatorMetra-ERM30", "id" : 302472913, "len" : 19, "volume_m3" : 0.000, "reverse_volume_m3" : 0.000, "prev_period_vol_m3" : 0.000, "date" : "2024-07-28", "mic" : "CRC"}

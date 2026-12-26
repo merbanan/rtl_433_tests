@@ -1,0 +1,79 @@
+# Apator Metra E-RM 30 modules with known values for prev_period_vol_m3
+#
+# Also see: https://github.com/merbanan/rtl_433/pull/3881
+# Frames are whitened again and with preamble and sync word added
+
+# id 302475713, volume 14.528, reverse volume 0.000, prev_period_vol_m3 11.648, date 2024-08-28
+{208}aaaa699aec4d8e9b658d9a28ea7ad2398b97570a9e11e7b2e63b
+
+# id 302475713, volume 16.384, reverse volume 0.000, prev_period_vol_m3 11.648, date 2024-09-27
+{208}aaaa699aec4d8e9b658d332cea7ad2398b97570a3f11e75527f6
+# id 302475713, volume 16.384, reverse volume 0.000, prev_period_vol_m3 1.792, date 2024-09-28
+{208}aaaa699aec4d8e9b658d332cea7ad2397497570a3e11e752c1c4
+
+# id 302475713, volume 22.648, reverse volume 0.000, prev_period_vol_m3 1.792, date 2024-10-27
+{208}aaaa699aec4d8e9b652d952cea7ad2397497570aaf11e75890a4
+# id 302475713, volume 22.648, reverse volume 0.000, prev_period_vol_m3 6.144, date 2024-10-28
+{208}aaaa699aec4d8e9b652d952cea7ad2391097570aae11e7bf47b9
+
+# id 302475713, volume 32.486, reverse volume 0.000, prev_period_vol_m3 6.144, date 2024-11-27
+{208}aaaa699aec4d8e9b65ed1222ea7ad2391097570a4f11e7b86b8e
+# id 302475713, volume 32.486, reverse volume 0.000, prev_period_vol_m3 9.728, date 2024-11-28
+{208}aaaa699aec4d8e9b65ed1222ea7ad2390a97570a4e11e75fdd86
+
+# id 302475713, volume 42.405, reverse volume 0.000, prev_period_vol_m3 9.728, date 2024-12-27
+{208}aaaa699aec4d8e9b650bb62bea7ad2390a97570a6f11e7b888a2
+# id 302475713, volume 42.405, reverse volume 0.000, prev_period_vol_m3 9.856, date 2024-12-28
+{208}aaaa699aec4d8e9b650bb62bea7ad2390597570a6e11e75feed1
+
+# id 302475713, volume 52.627, reverse volume 0.000, prev_period_vol_m3 9.856, date 2025-01-27
+{208}aaaa699aec4d8e9b65bba92dea7ad2390597570a3f15e7b5155c
+# id 302475713, volume 52.627, reverse volume 0.000, prev_period_vol_m3 10.112, date 2025-01-28
+{208}aaaa699aec4d8e9b65bba92dea7ad2390297570a3e15e752f31f
+
+# id 302475713, volume 63.627, reverse volume 0.000, prev_period_vol_m3 10.112, date 2025-02-27
+{208}aaaa699aec4d8e9b657b9425ea7ad2390297570aaf15e7552483
+# id 302475713, volume 63.627, reverse volume 0.000, prev_period_vol_m3 10.880, date 2025-02-28
+{208}aaaa699aec4d8e9b657b9425ea7ad2398f97570aae15e752638c
+
+# id 302475713, volume 70.446, reverse volume 0.000, prev_period_vol_m3 10.880, date 2025-03-27
+{208}aaaa699aec4d8e9b659d0029ea7ad2398f97570a4f15e7b88712
+# id 302475713, volume 70.446, reverse volume 0.000, prev_period_vol_m3 6.784, date 2025-03-28
+{208}aaaa699aec4d8e9b659d0029ea7ad2391f97570a4e15e7529238
+
+# id 302475713, volume 71.558, reverse volume 0.000, prev_period_vol_m3 6.784, date 2025-04-27
+{208}aaaa699aec4d8e9b65ed8929ea7ad2391f97570a6f15e7b87ce2
+# id 302475713, volume 71.558, reverse volume 0.000, prev_period_vol_m3 1.024, date 2025-04-28
+{208}aaaa699aec4d8e9b65ed8929ea7ad2397d97570a6e15e7524bc6
+
+# id 302475713, volume 72.459, reverse volume 0.000, prev_period_vol_m3 1.024, date 2025-05-27
+{208}aaaa699aec4d8e9b657b6e29ea7ad2397d97570aef15e7b8af16
+# id 302475713, volume 72.459, reverse volume 0.000, prev_period_vol_m3 0.896, date 2025-05-28
+{208}aaaa699aec4d8e9b657b6e29ea7ad2397197570aee15e75ff96f
+
+
+# id 302475713, volume 74.789, reverse volume 0.000, prev_period_vol_m3 0.896, date 2025-07-28
+{208}aaaa699aec4d8e9b650bbf27ea7ad2397197570a7e15e752e486
+
+# id 302475713, volume 78.780, reverse volume 0.000, prev_period_vol_m3 0.896, date 2025-08-27
+{208}aaaa699aec4d8e9b65cd0627ea7ad2397197570a9f1be7550d4f
+# id 302475713, volume 78.780, reverse volume 0.000, prev_period_vol_m3 3.968, date 2025-08-28
+{208}aaaa699aec4d8e9b65cd0627ea7ad239b297570a9e1be7522bff
+
+# id 302475713, volume 86.730, reverse volume 0.000, prev_period_vol_m3 3.968, date 2025-09-27
+{208}aaaa699aec4d8e9b657d0a2aea7ad239b297570a3f1be7b8ff90
+# id 302475713, volume 86.730, reverse volume 0.000, prev_period_vol_m3 7.936, date 2025-09-28
+{208}aaaa699aec4d8e9b657d0a2aea7ad2391497570a3e1be7528a04
+
+# id 302475713, volume 94.018, reverse volume 0.000, prev_period_vol_m3 7.936, date 2025-10-27
+{208}aaaa699aec4d8e9b654d2d2fea7ad2391497570aaf1be758c800
+# id 302475713, volume 94.018, reverse volume 0.000, prev_period_vol_m3 7.168, date 2025-10-28
+{208}aaaa699aec4d8e9b654d2d2fea7ad2391d97570aae1be752cc09
+
+# id 302475713, volume 172.741, reverse volume 0.000, prev_period_vol_m3 10.368, date 2026-05-28
+{208}aaaa699aec4d8e9b650bfaebea7ad2398c97570aee1ae75f91f8
+
+# id 302475713, volume 185.959, reverse volume 0.001, prev_period_vol_m3 10.368, date 2026-06-27
+{208}aaaa699aec4d8e9b65eb85ed9a7ad2398c97570a0f1ae7558e3b
+# id 302475713, volume 185.959, reverse volume 0.001, prev_period_vol_m3 13.184, date 2026-06-28
+{208}aaaa699aec4d8e9b65eb85ed9a7ad239e197570a0e1ae7b2c910
