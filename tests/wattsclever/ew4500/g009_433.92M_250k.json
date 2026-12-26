@@ -1,0 +1,6 @@
+{"time" : "@0.000000s", "model" : "WattsClever-EW4500", "id" : 1063, "channel" : 1, "battery_ok" : 1, "impulses" : 52593700, "mic" : "CRC"}
+{"time" : "@0.000000s", "model" : "WattsClever-EW4500", "id" : 1063, "channel" : 1, "gap" : 0, "mic" : "CRC"}
+{"time" : "@0.000000s", "model" : "WattsClever-EW4500", "id" : 1063, "channel" : 3, "battery_ok" : 1, "impulses" : 52593700, "mic" : "CRC"}
+{"time" : "@0.000000s", "model" : "WattsClever-EW4500", "id" : 1063, "channel" : 3, "gap" : 0, "mic" : "CRC"}
+{"time" : "@0.000000s", "model" : "WattsClever-EW4500", "id" : 1063, "channel" : 4, "battery_ok" : 1, "impulses" : 52593700, "mic" : "CRC"}
+{"time" : "@0.000000s", "model" : "WattsClever-EW4500", "id" : 1063, "channel" : 4, "gap" : 0, "mic" : "CRC"}
