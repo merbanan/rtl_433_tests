@@ -1,0 +1,3 @@
+{"time" : "@0.270192s", "model" : "BMW-GEN5", "type" : "TPMS", "brand" : 128, "id" : "3b86c945", "pressure_kPa" : 9.800, "temperature_C" : 24.000, "flags1" : 72, "flags2" : 1, "flags3" : 145, "msg" : "803b86c945044c48019196", "mic" : "CRC"}
+{"time" : "@0.370968s", "model" : "BMW-GEN5", "type" : "TPMS", "brand" : 128, "id" : "3b86c945", "pressure_kPa" : 9.800, "temperature_C" : 24.000, "flags1" : 72, "flags2" : 1, "flags3" : 146, "msg" : "803b86c945044c480192e7", "mic" : "CRC"}
+{"time" : "@0.478740s", "model" : "BMW-GEN5", "type" : "TPMS", "brand" : 128, "id" : "3b86c945", "pressure_kPa" : 9.800, "temperature_C" : 24.000, "flags1" : 72, "flags2" : 1, "flags3" : 147, "msg" : "803b86c945044c480193c8", "mic" : "CRC"}
