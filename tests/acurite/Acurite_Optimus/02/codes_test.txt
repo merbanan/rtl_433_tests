@@ -1,0 +1,50 @@
+# display 80 F, 70 %
+{80}7ae8057edb09e1c52ba2
+# display 67 F, 67 %, 23 hours since the last strike
+{80}7ae805fadebdf5c027e0
+# display 91 F, 62 %
+{80}7ae805ffd7a5f9c52bd3
+# display 90 F, 63 %
+{80}7ae805ff17b281c52ba8
+# sensor chip 69.47 F, 45.44 %
+{80}f961c5ffdd66ca665ff8
+# sensor chip 70.41 F, 57.26 %
+{80}f961c5ffddbe9a665f20
+# sensor chip 70.02 F, 48.46 %
+{80}f961c5ffdd4ebe665fd4
+# sensor chip 69.97 F, 46.55 %
+{80}f961c5ffddd2c6663f40
+# rain counter before 0.12 inch of rain
+{80}7ae884ffde39e1c52bd5
+# rain counter after 0.12 inch of rain
+{80}7ae8847db159b1c0270d
+# wind vane at 22.5 degrees, low battery
+{80}f96144ff7daf5a53ff7d
+# wind vane at 45 degrees, low battery
+{80}f96144fffa9f5a53ffea
+# wind vane at 67.5 degrees, low battery
+{80}f96144ff780f5a53ffd8
+# wind vane at 90 degrees, low battery
+{80}f96144fff5af5a53fff5
+# wind vane at 112.5 degrees, low battery
+{80}f96144ff72af5a53ff72
+# wind vane at 135 degrees, low battery
+{80}f96144ffeeff5a53ff3e
+# wind vane at 157.5 degrees, low battery
+{80}f96144ff6c5f5a53ff1c
+# wind vane at 180 degrees, low battery
+{80}f96144ff6a0f5a53ffca
+# wind vane at 202.5 degrees, low battery
+{80}f96144ffe70f5a53ff47
+# wind vane at 225 degrees, low battery
+{80}f96144ffe45f5a53ff94
+# wind vane at 247.5 degrees, low battery
+{80}f96144ffe15f5a535aec
+# wind vane at 270 degrees, low battery
+{80}f96144ffdecf5ad2ff7d
+# wind vane at 292.5 degrees, low battery
+{80}f96144ffdbcf5ad2ff7a
+# wind vane at 315 degrees, low battery
+{80}f96144ffd85f5ad25f67
+# wind vane at 337.5 degrees, low battery
+{80}f96144ff56af5ad23f15
