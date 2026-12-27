@@ -1,0 +1,4 @@
+{"time" : "@0.247756s", "model" : "Schrader-FSK", "type" : "TPMS", "id" : "86a0593f", "pressure_PSI" : 33.750, "temperature_C" : 29.000, "burst_repeat" : 0, "sequence" : 0, "mode" : 29, "mic" : "CHECKSUM"}
+{"time" : "@0.369400s", "model" : "Schrader-FSK", "type" : "TPMS", "id" : "86a0593f", "pressure_PSI" : 33.750, "temperature_C" : 29.000, "burst_repeat" : 1, "sequence" : 0, "mode" : 29, "mic" : "CHECKSUM"}
+{"time" : "@0.471380s", "model" : "Schrader-FSK", "type" : "TPMS", "id" : "86a0593f", "pressure_PSI" : 33.750, "temperature_C" : 29.000, "burst_repeat" : 2, "sequence" : 0, "mode" : 29, "mic" : "CHECKSUM"}
+{"time" : "@0.582968s", "model" : "Schrader-FSK", "type" : "TPMS", "id" : "86a0593f", "pressure_PSI" : 33.750, "temperature_C" : 29.000, "burst_repeat" : 3, "sequence" : 0, "mode" : 29, "mic" : "CHECKSUM"}

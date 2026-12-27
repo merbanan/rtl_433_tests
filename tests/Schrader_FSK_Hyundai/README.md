@@ -26,6 +26,13 @@ deflation/inflation test (pressure alert bursts, byte7=0x01, also while stationa
   g007 - AFFPA4 sensor 861cd397, alert while the tire is re-inflated (19.25 PSI):
          the alert also fires on a pressure rise
 
+Captures (433.92 MHz, 250 ksps CU8) from other vehicles, one burst (4 frames) each.
+The part numbers of these sensors are not known:
+  g008 - sensor 801c1e73, byte7=0x0e (31.75 PSI)
+  g009 - sensor 817c3e61, byte7=0x0e (35 PSI)
+  g010 - sensor 86a0593f, byte7=0x1d (33.75 PSI)
+  g011 - sensor 86beac7b, byte7=0x1d (31.25 PSI)
+
 Photos (regulatory label, read as is from the physical sensors):
   sensor_new_BG6FD4.jpg - 52940-E2100 / BG6FD4, FCC MRXBG6FD4, IC 2546A-BG6FD4,
                           ID 9187740A (the sensor recorded in g001/g002)
