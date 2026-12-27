@@ -1,0 +1,3 @@
+{"time" : "@0.248208s", "model" : "Renault-Keyfob", "id" : "dca6fd41", "button_code" : 4, "button" : "Lock", "repeat" : 1, "counter" : 266, "encrypted" : "c5cb0a2a", "mic" : "CHECKSUM"}
+{"time" : "@0.263988s", "model" : "Renault-Keyfob", "id" : "dca6fd41", "button_code" : 4, "button" : "Lock", "repeat" : 2, "counter" : 266, "encrypted" : "c5cb0a2a", "mic" : "CHECKSUM"}
+{"time" : "@0.279772s", "model" : "Renault-Keyfob", "id" : "dca6fd41", "button_code" : 4, "button" : "Lock", "repeat" : 3, "counter" : 266, "encrypted" : "c5cb0a2a", "mic" : "CHECKSUM"}
