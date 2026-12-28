@@ -16,7 +16,9 @@ remote#2-pressed-C g016_433.92M_250k.cu8
 remote#2-pressed-D g016_433.92M_250k.cu8
 ```
 
-The decoder for the EV1527 based smoke detector get the following for the same sequence of `A`, `B`, `C` and `D` as above:
+The Smoke-GS558 decoder now rejects these remotes, the reference output is empty.
+
+Before that the decoder for the EV1527 based smoke detector got the following for the same sequence of `A`, `B`, `C` and `D` as above:
 
 ```
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
