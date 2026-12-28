@@ -1,0 +1,3 @@
+{"time" : "@0.305024s", "model" : "Schrader-EG53MA4", "type" : "TPMS", "flags" : "4c9000", "id" : "756EE7F2", "pressure_kPa" : 244.750, "temperature_C" : 12.000, "mic" : "CHECKSUM"}
+{"time" : "@0.477332s", "model" : "Schrader-EG53MA4", "type" : "TPMS", "flags" : "4c9000", "id" : "756EE7F2", "pressure_kPa" : 244.750, "temperature_C" : 12.000, "mic" : "CHECKSUM"}
+{"time" : "@0.592412s", "model" : "Schrader-EG53MA4", "type" : "TPMS", "flags" : "4c9000", "id" : "756EE7F2", "pressure_kPa" : 244.750, "temperature_C" : 12.000, "mic" : "CHECKSUM"}
