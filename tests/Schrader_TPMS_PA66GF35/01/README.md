@@ -5,6 +5,8 @@ Also marked PA66-GF35, this is a 433MHz TPMS sensor.
 Data captured at room temperature (22-23 degrees) and ambient pressure (sensors not fitted to a tyre), triggered using a LF signal.
 I can't find out anything about the protocol as there's no FCC number, but hopefully it's similar enough to other Schraders that someone can figure it out.
 
+The number on the label is the ID in decimal: SEL866306602 is `33A2CA2A`.
+
 
 Used for a variety of european (mainly GM) cars:
 
