@@ -58,3 +58,13 @@ rtl_433 -c 0 -R 435:id=58070B -Y classic -Y level=-14 -F json -r g001_915M_250k.
 
 Expect model `LaCrosse-BBQ1`, decimal ID 5768971, both probes connected,
 `battery_ok` equal to 1, and temperatures of 140 °C and 23 °C.
+
+## Device photos
+
+![Front of the LTV-BBQ1 showing probe B at 73 °F above probe A at 244 °F](front.jpg)
+
+The display shows B above A. With the display facing you, socket A is on the left and socket B is on the right. The photo was taken separately from the recordings.
+
+![Rear label showing model LTV-BBQ1, frequency 915 MHz and transmitter ID 58070B](back.jpg)
+
+The six visible digits on the label match the transmitter ID in the recordings. The barcode and suffix are covered.
