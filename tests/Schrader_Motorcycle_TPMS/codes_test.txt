@@ -1,0 +1,29 @@
+# Schrader Motorcycle TPMS (RDC3)
+# {N}<hex>
+#
+# Codes posted by @MrPickle007 in https://github.com/merbanan/rtl_433/issues/3512
+# with the pressure changed by hand, about 15 C
+{69}7fffea1059eff20578
+{69}7fffea1059ee3a0758
+{69}7fffea1059ecd20070
+{69}7fffea1059e981ff70
+{69}7fffea1059e671fa38
+{69}7fffea1059e68205e0
+{69}7fffea1059ec720068
+{69}7fffea1059efa20950
+{69}7fffea1059f3320ae0
+{69}7fffea1059e051fff0
+{69}7fffea1059e3d20130
+{69}7fffea1059e67201e8
+{69}7fff6a1059e91203b8
+{69}7fff6a1059ec420f50
+{69}7fff6a1059effa0918
+{69}7fffaa1059ef9a0870
+{69}7fffea1059f34a0cf8
+{69}7fffea1059f01207d0
+{69}7fffea1059f02a0488
+# From a ride, these were posted without the preamble, it is added here
+{69}7fffea1059eee29a90
+{69}7fffea1059eeca9898
+{69}7fffea1059ef2a98b0
+{69}7fffea1059ef2aa018
